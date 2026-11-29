@@ -1,0 +1,53 @@
+Good morning Brad, this is your Modern Battlefield brief for Sunday, November twenty-ninth.
+
+Ukraine stopped only about fifty-nine percent of Russia's jet-powered drones overnight, the lowest night in this run, and Ukrainian military sources say a throttled satellite link over occupied territory is part of why interceptors can't catch them early. Zelensky signed a decree that bans reporting on strike damage and gives agencies one month to put defenses and shelters at critical energy sites, as a new analysis finds none of the Kyiv region's planned substation shelters finished. And two weeks after the alarm at Lakenheath, nobody can say on the record whether it was six drones or three light planes, while one unknown drone shut a German airport for two and a half hours on Friday night.
+
+The air war.
+
+From six on Saturday evening, Russia launched one hundred forty drones at Ukraine, and ninety-three of them were jet-powered. By seven-thirty Sunday morning, the Air Force said it had downed or jammed one hundred one, but only fifty-five of the jets. That's about fifty-nine percent. Thursday night was sixty-one, Friday night bounced back to seventy-three, and now it's below both. There were hits at twenty-seven locations. In Kyiv a woman was killed and five people were hurt, including a five-year-old, and a kindergarten was damaged. Women were also killed in Odesa region and in Zaporizhzhia, where rescuers pulled her fourteen-year-old daughter out of the rubble. And in Nizhyn, the toll from Thursday's strike on an enterprise rose to seven when the rescue ended.
+
+Two other follow-ups. The mass missile strike Zelensky warned of on Thursday still hasn't come; that's three nights of drone-only raids. And Moscow has released no damage figures for the four hundred sixty-two Ukrainian drones its mayor counted on Friday night. The Institute for the Study of War reports Ukrainian hits on a refinery in Rostov and an oil pumping and storage station in Samara.
+
+Here's the part that connects. Two Ukrainian military sources told the Kyiv Independent on Friday that the speed limits on Starshield, the military version of Starlink, now apply only over Russian-occupied territory. One called it "clearly" a political decision. They say some medium-range drone missions there, the ones that go after launch sites, radars and air defenses, have taken extremely high losses, and others were cancelled. Zelensky told BBC Ukrainian that over occupied land, interceptors can't catch the jet Shaheds at all, and over Ukrainian-held land they often catch them too late, when the drones are already striking energy sites. The Wall Street Journal reports some Ukrainian strike vehicles used an Israeli satellite network called HiSKY for the Kerch bridge attack.
+
+Why it matters: the best place to stop a jet drone is far forward, before it's over the grid, and that is exactly where the link is cut. Ukraine doesn't control the network or the decision, and the workarounds add steps that can fail.
+
+Protecting the grid.
+
+On Saturday Zelensky signed a decree that tells the government to block media reporting on the effects of attacks, repair schedules and the state of protective structures at energy and water sites. It also sets a one-month clock. Agencies must put electronic warfare and active defenses at the most critical energy facilities, review which sites get air-defense cover first, bring more private and state companies into air-defense fire groups, and finish what it calls second-level protective structures.
+
+An analysis by the news outlet bne IntelliNews shows how big that job is. Two hundred thirty-five transformers have shelters, and the energy minister said in October that only one sheltered unit had been hit in six months. So shelters work. But none of the twenty-six shelters planned for the Kyiv region's mid-size substations is finished. Contractors were paid about eighteen million dollars in advances against about half a million dollars of certified work, and the nuclear operator's substations were never protected at all, with investigators alleging over a hundred million dollars lost to kickbacks. A big replacement transformer takes six to eighteen months to get.
+
+Why it matters: a month, in winter, under fire, with contractors who have already missed their schedule, is a very short deadline. And the reporting ban denies Russia damage data, but it also makes it harder for anyone outside government to check whether the shelters get built.
+
+Who flew over Lakenheath.
+
+The Financial Times reports that on November thirteenth, US forces used counter-drone technology to drive off about six drones around Royal Air Force Lakenheath, the Air Force's largest fighter base in Europe, and recovered none. Officials can't rule out that they carried weapons or cameras, and the paper's sources suspect Iran, though nobody has said that on the record. US Air Forces in Europe won't discuss it, citing operational security. Here's the problem: on November twentieth we covered a ferry pilot who says their three small Cirrus planes set off that alarm. The new reports don't address that account, and the reported lockdown times differ by two hours.
+
+Then on Friday night a single unidentified drone stopped all flights at Cologne-Bonn airport in Germany from just before ten until about twelve-thirty. Nobody knows who flew it. A German security expert said the country's critical-infrastructure law "says nothing about drones."
+
+And Poland gave more detail on its border no-fly zone. The infrastructure minister now says it could run thirty to forty kilometers deep, not ten. The deputy defense minister said that if an aircraft coming from Ukraine shows up on radar at a certain altitude and speed, "that forms the basis to shoot it down." Since October, Polish pilots haven't needed to see a target with their own eyes to fire. It's due in late December or early January.
+
+Contractors in the Gulf.
+
+In Italy, Rome prosecutors opened a homicide investigation into the deaths of the two Rheinmetall Italia technicians killed in Kuwait while maintaining air-defense radar antennas. Their unions called an eight-hour strike at the company's Rome headquarters for the day the bodies come home, expected early this week, and they're demanding that all workers in war zones be brought back to Italy now. Iran still denies launching the drone. Meanwhile Saudi Arabia says it intercepted a Houthi cruise missile near Riyadh on Friday and four ballistic missiles over the south on Saturday, one near a power station in Jizan.
+
+Why it matters: air defenses abroad depend on contractor technicians. If the unions win, the maintainers leave. If they don't, the same exposed antenna work goes on under the same threat.
+
+The railway.
+
+This one's a few days old but new to us. Trains carry about sixty percent of Ukraine's freight and over a third of its passengers. Since September the railway has run a two-level alert. On yellow, meaning drones, trains keep running and stop only when a threat closes on that particular train. On red, meaning missiles or a mass attack, boarding stops and people go to shelters. When a train is threatened, passengers get off and walk at least two hundred meters away, usually into a tree line. One conductor counted thirteen evacuations on a single trip, the longest three and a half hours. The infrastructure minister says Ukraine has lost nearly four hundred locomotives this year and is buying used ones from Finland and with a World Bank grant. On Saturday Russia claimed hits on four more.
+
+Research and one claim.
+
+A RAND paper for the Air Force, from September and new to us, lays out why base defense is so messy. The Army owns short-range air defense under rules from the nineteen-fifties. The joint agreement from the eighties lapsed. Not every base is covered by the law that lets the military take down drones, so some can act only in self-defense. And security forces haven't been trained for drones; attendance at the joint counter-drone school isn't required and has been "spotty at best." One officer told the authors, "I did not become a Security Forces officer so I could look at a radar screen."
+
+And Iran's Revolutionary Guard showed off a two-kilogram interceptor it claims hits six hundred kilometers an hour, plus small munitions built to find targets without satellite navigation or a radio link. There's no footage or test data, and the speed claim is hard to believe. But the direction matters: a drone that doesn't need a radio link gives jammers nothing to work with.
+
+Quick follow-ups.
+
+The forty-eight-missile Patriot contract still has no signature reported. No new evidence for Brave1's laser kill, and no Tryzub results. Nothing new verified on the Navy medical battalion. The Helsinki Commission still hasn't named witnesses for its December third briefing, there are no Mongoose test results, and the Federal Communications Commission's final drone-radar order still isn't posted. This week's weekly synthesis is in the written brief.
+
+One thing to think about.
+
+Put Lakenheath, Cologne and Poland side by side. The hard problem is deciding what something in the sky is, fast enough to act and sure enough to be right. It's hard because the evidence and the clock pull in opposite directions. A small plane with its transponder off and a drone can look alike on radar at night. A jet drone and a cruise missile overlap in speed. The window to engage is a few minutes, and the last check, a pilot's eyes, fails in cloud. Wait for certainty and the drone is gone, or the warhead lands. Fire on a radar track and you may shoot down a lost pilot over a town. Poland's answer is to change the airspace: clear everyone friendly out of a thirty-kilometer strip so that anything left in it can be treated as hostile. That only works if every hobby pilot and crop duster knows the rule and follows it, every single day. And Lakenheath shows the other half of the problem. Two weeks on, the people who sheltered in place still haven't been told what flew over them. If you can't say afterward what you engaged, you can't tell whether the defense worked, and neither can the next base.
