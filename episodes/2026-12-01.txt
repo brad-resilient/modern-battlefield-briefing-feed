@@ -1,0 +1,59 @@
+Good morning Brad, this is your Modern Battlefield brief for Tuesday, December first.
+
+The Russian missile strike Ukraine has been warning about for a week appears to be under way this morning, and Kyiv closed its bridges before it arrived because military sources say the bridges are the main targets. Getting wounded soldiers out of the front line now works like a relay race of robots, drones and armored vehicles, but the first leg is still people on foot, and on Thursday a congressional commission hears from three people who work on those gaps. And warnings are coming too late: shipping alerts for two ships hit near the Strait of Hormuz came out two days after the attacks, and a new account says American officers' written warnings about Iranian drones went unheeded before six soldiers were killed in Kuwait.
+
+The air war over Ukraine.
+
+From six on Monday evening, Russia launched one hundred five attack drones, plus decoys. Eighty-six of them were jet-powered, about four in five, the highest share of any night in this run. Ukraine's Air Force says it stopped seventy-six drones, including fifty-seven of the jets. That's about sixty-six percent of the jets, down from seventy-two percent the night before and fifty-nine on Sunday. Hits were recorded at sixteen locations. In Kyiv a warehouse burned and debris came down on an infrastructure site, and one person was killed in Zaporizhzhia.
+
+Then, this morning, came the strike Zelensky had been warning about. At about eight forty Kyiv time the Air Force reported up to five Tu-160 strategic bombers in the air over northern Russia. A few minutes before nine it reported a likely cruise missile launch, and by mid-morning it said the attack would combine ballistic and cruise missiles with drones, with a ballistic missile already heading for Sumy. When this was written, no results had been published.
+
+Here's why the mix matters. The jets come first and wear down the defense, and Ukraine has to keep its ballistic-capable interceptors back for the missiles that follow. Ukraine's defense minister says Russia launched more than four thousand jet drones in October, up from under three hundred a month at the start of the year.
+
+Kyiv's bridges.
+
+Zelensky issued a rare public warning in daylight: a possible missile strike this morning on Kyiv and other cities, and roads, including bridges, already closing. Mayor Vitali Klitschko said military sources name the capital's bridges as the main targets, and police stopped traffic on all of them under the red alert. Ballistic missiles already damaged three Kyiv bridges over the Dnipro River on November twentieth.
+
+Kyiv is split by a wide river and depends on a handful of bridges for traffic, rail, repair crews and ambulances. Closing them keeps people off them, but it also stops everything that has to cross. A long bridge can't be hardened against a ballistic warhead, and the warning time is a few minutes. So a city ends up choosing between keeping people moving and keeping them alive, every time an alert sounds.
+
+Moving the wounded.
+
+Business Insider, in a piece summarized by Ukrainian outlets on Sunday, describes how Ukrainian units now run supply and evacuation as a relay. One brigade sent food and water by ground robot to heavy-drone crews, who split it into smaller loads for the last stretch, because smaller drones are harder to spot. For the wounded, a ground robot carries the casualty from where medics can't go to a point where an armored vehicle takes over. But because of the robots' range and the terrain, the wounded sometimes have to reach the robot on their own, or be carried by the soldiers next to them.
+
+Oleksandr Yabchanka, who runs robotics for the Da Vinci Wolves battalion, says units want to pull robot operators back from about five kilometers to about ten kilometers from the line. He says robots can't yet replace soldiers up front, and that conditions change about every six months as Russia fields longer-range drones, so units keep reworking the robots' radios and batteries.
+
+Every handoff in that chain is a place where a wounded soldier waits, often in the open, and the first leg is still done by people.
+
+On Thursday, the Helsinki Commission in Congress holds a briefing called Saving Lives on the Frontlines. The panel is now named: Doctor Jeffrey Young, a retired University of Virginia surgery professor; Daniel Solchanyk, health director at the aid group Razom; and Olga Rudneva, who founded the Superhumans Center for prosthetics and rehabilitation. The notice lists the gaps: combat medics, trauma supplies, blood, surgery, evacuation, and prolonged care near the front. Those are the same gaps this brief has tracked since October. No Ukrainian military medical officer is on the panel.
+
+Lessons that didn't travel.
+
+The Atlantic reported in mid-November, and Ukrainian outlets picked it up again this morning, that senior American officers in Germany had trained with Ukrainian interceptor drones and wrote detailed reports, one in December of last year and another in February, urging Middle East commands to adopt the same defenses against Iranian Shahed drones. That didn't happen. On the second day of the Iran war, a drone hit the logistics site at Kuwait's Port Shuaiba and killed six soldiers. A whistleblower complaint from an Army major says a counter-drone system discussed for the site never arrived, and the site had no physician, no permanent aid station and one ambulance. Sources say officers who raised alarms were pushed out. The Pentagon calls the claims of unpreparedness disgusting and says Central Command built the most extensive air defense umbrella in the world.
+
+The lessons existed and were written down. For them to protect anyone, they had to get from one theater's reports into another command's orders and budget before the attack, and that depends on who's listening.
+
+The Strait of Hormuz.
+
+The United Kingdom's maritime reporting center says a tanker off Oman and a tug off the United Arab Emirates were hit by unknown projectiles on November twenty-eighth. No one was hurt. The warnings went out on the thirtieth, two days late, without naming the ships. The center counted more than thirty-five attacks in the strait in October, the most of the war, and at least twenty-two in November. Iran fields several kinds of mines, including a limpet mine that can be scattered in numbers and uses sensors to find and attach to a ship's hull. A warning that comes two days later tells the next ship where the danger was, not where it is now.
+
+Hunting launchers.
+
+Short of Patriot missiles, Ukraine is going after the launchers. Its defense minister says Ukraine has hit sixteen Iskander and S-400 targets in recent months, double the count from early October, and that it has forced Russia to cancel or change some ballistic attacks. He also says Russia builds one ballistic missile every five hours. An analyst says Ukraine has about six minutes to find a launcher as it sets up and hit it. Ukraine has stopped only about one in thirteen ballistic missiles since September, and on Monday Zelensky said Ukraine's Patriot launchers have been empty. The forty-eight-missile Patriot contract is still unsigned.
+
+Sensing the drones radios can't find.
+
+An Israeli company called Oraqon has come out with an optical sensor, a kind of radar that uses light, aimed at drones that give off no radio signal, like the fiber-optic drones Hezbollah flies. It says the sensor tracks drones a meter off the ground, tells them from birds and spots payloads at several kilometers. An unnamed American contractor has ordered it. Every one of those numbers comes from the company, and there are no independent test results yet. The problem it targets is real: fiber-optic drones beat both radio detection and jamming, the two tools most bases depend on.
+
+Money and programs.
+
+DroneShield says it got several million dollars in orders through the Pentagon's counter-drone marketplace, run by Joint Interagency Task Force four-oh-one. That marketplace lets bases buy sensors and defeat systems directly; it logged about twenty-one million dollars in purchases by August and now lets allies, including Australia, Poland and South Korea, buy through it. A catalog speeds up buying. Installing the gear, staffing it and training people to tell a drone from a light plane still falls to each base.
+
+And Poland signed a contract worth about three hundred million dollars over five years for Palantir's Maven decision-support system across all its commands. The defense minister insists that all the keys, servers and data stay with the Polish military.
+
+Follow-ups.
+
+The Washington Post says it stands by its report that Iran used Starlink against American forces. SpaceX wants a retraction, and Representative Jim Himes, who takes over the House Intelligence Committee in January, says SpaceX has to answer for it. Still no official account of what flew at Lakenheath. The bodies of the two Rheinmetall Italia technicians were expected home this week; no word yet that they've arrived. Nothing new on the Starlink ground-station arson case, Benghazi's port, or the Defense Innovation Unit's strike-drone call, which closes December seventh. The Ukrainian laser's jet-drone kill has a short video but still no date or place, and there are no results for the Tryzub laser or the Mongoose buggy. The Federal Communications Commission's drone-radar order still isn't posted.
+
+One thing to think about.
+
+Today's hard problem is warning. A warning has to be early enough to act on, precise enough that people believe it, and trustworthy. This week shows how often it misses on all three. At sea, ships learned about two attacks two days after they happened, from reports filed by the victims. In Kyiv, a missile warning shut every bridge, which is the right call, but it stops the whole city from crossing the river each time. On October thirtieth, fourteen people died on a Dnipro rail platform despite more than ten minutes' warning. In early November someone hacked Ukraine's alert app and sent fake nuclear warnings, and in October alerts closed shopping malls for about a third of their opening hours, which teaches people to tune them out. And at Port Shuaiba, the warning that mattered wasn't a siren, it was a written report that never reached the people who could act on it. Better sensors help. The hard part is that every false or vague alarm makes the next real one less believable, and every precise one depends on someone seeing the threat in time and getting word to the people in its path.
