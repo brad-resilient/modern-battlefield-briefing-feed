@@ -1,0 +1,53 @@
+Good morning Brad, this is your Modern Battlefield brief for Wednesday, December second.
+
+The Russian missile strike Ukraine warned about for a week landed on Tuesday, and Ukraine's Air Force said openly that it didn't have enough missiles to stop it: no ballistic missiles were reported shot down, and most of the cruise missiles were aimed at a single river crossing in the city of Cherkasy. That crossing is now closed, and in Kyiv five people were killed, sixty-two injured, and eleven hospitals ran on their own generators in ten-below weather. And an Army investigation reportedly found that none of the sensors at Port Shuaiba in Kuwait saw the drone that killed six American soldiers there in March.
+
+The strike.
+
+Here's the outcome of yesterday's attack. Russia fired four ballistic missiles, Iskanders and S-400s, and thirty-six cruise missiles, mostly Kh-101s, along with more than a hundred attack drones. By three in the afternoon, Ukraine's Air Force reported twenty-three cruise missiles and six small jet drones called Banderols shot down or jammed. That's about sixty-four percent of the cruise missiles. It reported no ballistic missiles shot down, zero of four. Results for the drones were still being counted, and I couldn't find a final tally. Hits were recorded at twenty locations, mostly in the Cherkasy and Kyiv regions, and energy facilities were damaged in seven regions.
+
+The Air Force spokesman, Yurii Ihnat, said the bulk of the cruise missiles were aimed at the bridge in Cherkasy, and that intercepting them, in his words, "was extremely difficult given the missile shortage we face today."
+
+In Kyiv, the city closed all its bridges for about three hours, and they reopened with no new damage. But five people were killed and sixty-two injured, two of them teenagers. Debris hit the ground floor of a twenty-five-story apartment building, fifteen cars burned in a parking lot, and a kindergarten, a school and a medical facility were damaged.
+
+The air force has now said in public that it couldn't defend the target Russia picked. When interceptors are that short, defenders have to decide which city or crossing gets covered, and the attacker simply goes after what's left uncovered.
+
+Cherkasy's crossing.
+
+The target was the crossing on the dam across the Kremenchuk Reservoir, which carries the main highway from Cherkasy to the other side of the Dnipro. It's the only permanent crossing near the city. Ukrainian officials confirm the hit but haven't said how bad the damage is; Russia's Defense Ministry claims a span collapsed, which isn't confirmed. Road traffic is closed, and the detours run through towns dozens of kilometers away. Twelve people were injured in Cherkasy. Starting this morning, the railway is running eleven extra shuttle trains between Cherkasy and Zolotonosha, about every two hours, roughly an hour each way. The government says it will pay for repairs, with no timeline.
+
+A city with one crossing has one choke point for food, repair crews and ambulances. The workarounds, long detours and a train every two hours, are slower and can be hit too.
+
+On the same day, Ukraine's Defense Ministry approved its first amphibious ground robot, called Triton. It's an eight-wheeled machine rated for sixty kilometers on land and eight on water, carrying up to two hundred kilograms. A unit of the ninety-third Mechanized Brigade first used it in September to move food and ammunition more than forty kilometers over land and water. Rivers and marshes stop trucks and ordinary robots, and soldiers wading across with supplies are easy to see. But two hundred kilograms is a few days' supply for a small position, and a robot on open water has nowhere to hide.
+
+Hospitals on their own power.
+
+After the strike, electricity, heating and water went out on Kyiv's left bank and parts of the right bank. Eleven city hospitals switched to running on their own generators, boiler houses and wells, and the mayor says they kept providing full care. It was about ten below zero Celsius, around fourteen Fahrenheit, that morning. The national grid operator, Ukrenergo, said power was coming back gradually.
+
+The same strike that wounded sixty-two people in Kyiv cut the power, heat and water to the hospitals treating the city's wounded. Each one has to keep its backup fueled and running for an outage nobody can predict, while the casualties are arriving.
+
+The overnight drones.
+
+Overnight into this morning, Russia launched seventy-seven attack drones; fifty-two were jet-powered, about two-thirds of the raid, down from four in five the night before. Ukraine stopped thirty-four of the jets, about sixty-five percent. That's close to Tuesday's sixty-six and below seventy-two on Monday. Hits were recorded at twelve locations. So again, about a third of the jets got through, the night after a missile strike that used up interceptors.
+
+Port Shuaiba.
+
+The Washington Post reports, from people familiar with it, that the Army's investigation into the March first strike on the Port Shuaiba logistics site in Kuwait finds that none of the site's sensors picked up the drone. Investigators say it was an Iranian Shahed, and jet-powered, the faster version more associated with Russia's attacks on Ukraine. A source told CNN the site had concrete barriers against car bombs and nothing against drones or missiles. The inquiry reportedly recommends no disciplinary action, technical details won't be made public, and the Pentagon says the report comes out in the coming days. Yesterday's brief covered The Atlantic's account that officers' written warnings went unheeded. Now the Army's own investigation reportedly says the sensors saw nothing.
+
+A fast jet drone diving onto a small logistics site can arrive with no warning at all, so the sirens and bunkers never come into play. Rear-area sites like this are everywhere, and each one would need its own sensors, people watching them and a way to shoot back.
+
+The Strait of Hormuz.
+
+The United Kingdom Maritime Trade Operations center has added a third ship to its late reports, a tanker hit off Khasab, Oman, on November twenty-seventh. No casualties. Then on Tuesday, Iran's Revolutionary Guard claimed three more tankers hit mines on a route it calls unauthorized. None were named, and the maritime center hadn't confirmed any of them. So ship crews now get confirmed reports days late from one side and unconfirmed claims within hours from the other.
+
+Patriots.
+
+Military Times laid out the Patriot holdup. The allied-funded missiles were due in four monthly batches from September through December, eight, ten, ten and twelve, and as of November twenty-fourth none had been approved for transfer. About twenty older-model Patriot missiles are also waiting. Zelensky says it "depends solely" on Defense Secretary Hegseth. The Pentagon says there's no change in policy. Ukraine's defense minister has asked partners to lend three hundred interceptors from their own stocks now. The same day, Ukraine's Air Force said it didn't have the missiles to defend Cherkasy.
+
+Follow-ups.
+
+The bodies of the two Rheinmetall Italia technicians killed in Kuwait arrive in Rome this morning for a private ceremony; prosecutors' homicide inquiry continues. Nothing new on the Starlink and Iran dispute or on Lakenheath, where the Air Force still won't describe its counter-drone measures. Tomorrow at eleven, the Helsinki Commission briefing on Ukraine's battlefield medicine goes ahead with a trauma surgeon, a medical-aid director and the head of a rehabilitation center. The Defense Innovation Unit's strike-drone call still closes December seventh. No new results for the Ukrainian lasers or the Mongoose evacuation buggy, and the Federal Communications Commission's drone radar order still isn't posted.
+
+One thing to think about.
+
+Today's hard problem is keeping small drone units powered, especially in winter. Two Army lessons-learned papers this year lay it out. One, drawn from Ukraine, says a single drone team can go through ten to twelve battery charges a day. Each pack flies twenty-five to thirty-five minutes and takes an hour or more to recharge, and a team running two small generators can burn twenty to thirty liters of fuel a day. The other, drawn from American training rotations, found units often show up with enough charged batteries for two or three days, and then their drones stop flying, not because the enemy shot them down, but because the battery resupply wasn't planned well enough. Now add the cold. At twenty below Celsius, a lithium battery can lose forty to fifty-five percent of its usable capacity, and charging one below freezing can damage it permanently. A platoon may carry several battery types that don't fit each other's chargers. And the obvious fix, a generator, gives off noise and heat, and the Ukraine paper says generators and cabling are increasingly targeted by Russian artillery and drones. So the drone team has to make its own power, keep it hidden, keep it warm, and keep it compatible, all while the enemy is hunting the generator. That's why it's still hard.
