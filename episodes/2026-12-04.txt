@@ -1,0 +1,61 @@
+Good morning Brad, this is your Modern Battlefield brief for Friday, December fourth.
+
+Ukraine stopped about three in four jet-powered drones overnight, and jets were again most of what Russia sent, as Kyiv holds a day of mourning for the five people killed at the Oasis mall. Survivors of the Port Shuaiba strike describe an evacuation that looks nothing like the Army's finding that it succeeded, and a member of the House Armed Services Committee says the review never says what went wrong. And American officials told The New York Times that an Iranian drone destroyed a Patriot battery's radar in Bahrain last month.
+
+Last night.
+
+Ukraine's Air Force says Russia launched seventy-one drones from Thursday evening, fifty-one of them jets. Forty-four were brought down or jammed, including thirty-nine of the jets. That's a jet stop rate of about seventy-six percent, down from about eighty-one the night before, and jets went from about four in ten of the raid to nearly three in four. Hits were recorded at twelve locations.
+
+Under those numbers is another war: Ukraine's General Staff says Russia used eight thousand eight hundred thirty-six attack drones on Wednesday alone, most of them short-range drones at the front.
+
+The jet share swings from night to night, and each swing changes who carries the load. Gun crews and interceptor drones can handle the slow Shaheds. The jets need missiles, or the handful of interceptors fast enough to catch them.
+
+The mall, and the gap under the radar.
+
+The toll at the Oasis shopping center in Kyiv's Obolon district rose to five on Thursday, with more than thirty wounded across two districts that morning. President Zelensky said a Shahed hit the mall; the mayor first called it a missile. Kyiv declared today a day of mourning. Nobody official has yet explained how the drone reached the mall after the all-clear.
+
+The closest thing to an explanation came from Serhiy Beskrestnov, the president's adviser on defense technology, who goes by Flash. In an interview Thursday, he said Russian drones drop so low as they approach Kyiv that radars can't see them. And he said that once a drone is low over the city, air defense must not shoot it down, in his words because of "risks for people." He also rejected claims that Ukrainian jamming makes drones fall on homes. Jamming, he said, makes a drone lose track of where it is and circle; it doesn't bring it down. I'll flag that tying the mall strike to that low-altitude gap is my inference, not anything an official has said.
+
+Put those two statements together and you get a hole in the defense exactly where people live. A drone low enough to slip under the radar is also too low to shoot safely over a city, and an all-clear rests on a picture of the sky that can't see that layer.
+
+Hormuz and a radar in Bahrain.
+
+The New York Times, citing unnamed officials, reports that an Iranian drone destroyed the radar of a Patriot air-defense battery in Bahrain on November twenty-first. Iran's Revolutionary Guards claimed hits on Patriot batteries and a radar that night, which we covered as unconfirmed. The Times also reports American forces intercept about a dozen Iranian drones a day over the Strait of Hormuz, that at least fifteen commercial ships were hit in the second half of November, and that the United States has lost sixty-nine of its own drones since the war began, about a quarter of the Reaper fleet. It says the military is running low on some of the air-to-air missiles it uses against Iranian drones. The Pentagon says most of the reporting is inaccurate but won't say which parts.
+
+A Patriot battery without its radar is blind. The radar has to transmit to work, which tells the enemy where it is, and replacements are few and slow to build. Like the Kuwaiti radar station where two Italian technicians were killed last week, the sensors are now the targets.
+
+NATO's kill web.
+
+At a conference in Germany, an Army general described NATO's effort to build what he called "one kill web, nation-to-nation" along the eastern flank, a shared data layer where each country keeps control of what it provides. In a four-day test in Romania, three radars from different makers were merged into one air picture without hardware changes, and a counter-artillery radar's feed became usable drone-tracking data. An Army colonel said the United States doesn't want to copy Ukraine's battle-management system, DELTA, because its constant links to the cloud add delay, and against a jet drone a few seconds matters.
+
+Port Shuaiba survivors.
+
+The Associated Press published soldiers' accounts from the Army's report on the March first strike in Kuwait. Many had taken off their protective gear minutes earlier, after an all-clear ended hours in shelters. They treated each other with tourniquets and dressings, and some drove the wounded to a Kuwaiti hospital in their own vehicles. One soldier said he tried to load Sergeant First Class Nicole Amor into an ambulance that already held a body; no one removed it, and she was taken by SUV. Another said, "If we would have had the care there," she "would potentially still be alive." Accounts conflict on whether medics were told to stay in place. CBS reports two sworn witnesses said there were no mass-casualty rehearsals, though the report says units prepared, and investigators told Sergeant Amor's husband her injuries could not have been survived.
+
+Soldiers also said drones scouted the site the night before, that a counter-drone system they asked for was called "not a priority," and that a request for overhead cover over the tin-roofed operations center was denied. Representative Pat Ryan of New York, on the Armed Services Committee, wrote that the review failed to identify what went wrong and who was responsible. No hearing has been announced.
+
+The plan said ambulances and medics. What happened was friends, SUVs and phone maps, because the people and vehicles that would run the plan were caught in the same blast, and nobody had rehearsed that.
+
+Battlefield medicine.
+
+The Helsinki Commission's briefing on Ukraine's battlefield medicine did happen Thursday, with trauma surgeon Doctor Jeffrey Young, Daniel Solchanyk of the aid group Razom, and Olga Rudneva of the Superhumans rehabilitation center. A recording is posted on the Commission's page, but I couldn't open it, and I found no transcript or coverage yet. So there are no new figures from it on evacuation times, blood or tourniquets. I'll keep checking.
+
+For context, Doctor Young said in a profile last year that helicopter evacuation is largely impossible in Ukraine, that ambulances proved too visible to drones so teams switched to converted SUVs, that blood reaches trenches by drone, and that front-line staff are trained to keep patients alive for one to three days.
+
+And on the research side, a review out of Beth Israel Deaconess and Harvard screened more than eleven hundred papers and found seven that fit. Not one evaluated drones or robots as tools for evacuation or care; they appear only as the things causing the injuries. None measured survival. A separate preprint, not peer reviewed and written by authors with an interest in blood-substitute products, cites a Ukrainian group from last year in which more than sixty percent of casualties reached a forward surgical team after more than three hours, compared with fifteen percent in twenty sixteen. Ukraine now runs tens of thousands of robot missions a month, and nobody has published whether the wounded they carry do better.
+
+Interceptors and testing.
+
+Germany will lend Ukraine missiles for the IRIS-T air-defense system straight from its own army's stocks, to be paid back in twenty twenty-seven from deliveries Ukraine has already ordered. The number wasn't given. Lending from stock gets around factory lead times, but it leaves the lender short until the payback comes. The sixty American Patriot interceptors are still waiting on approval, with no word since Secretary Rubio's "some news soon."
+
+At home, the Army says its Permissive Test Range Initiative is trying to get small companies onto a test range within thirty days, instead of the twelve to eighteen months typical at places like White Sands, with counter-drone interceptors a priority. About a hundred fifty companies have asked. Because permissions to test under jamming take so long, the Army built its own jammed environment, open one week each quarter. One week a quarter is a small window against a threat that changes every few months.
+
+And a Pentagon memo sets deadlines for the new Autonomous Warfare Command: guidance to the services today, including on career fields for robotics; a nominee for commander by January seventh; and initial capability by October twenty twenty-seven. Right now drone operators come out of many different jobs, with no common career path to keep them.
+
+Follow-ups.
+
+Still nothing official on the Cherkasy crossing, and no downed count for Wednesday's daytime jet raid. Iran's Revolutionary Guards claimed another tanker hit a mine Thursday; it isn't confirmed, and an American official called last week's three-tanker claim false. Nothing new on the Paris drone, Starlink and Iran, Lakenheath, the Ukrainian lasers or the Mongoose evacuation buggy. The Defense Innovation Unit's strike-drone call closes Monday, and the Federal Communications Commission's drone radar order still isn't posted.
+
+One thing to think about.
+
+Today's hard problem is the drone that has already arrived. Every air defense wants to kill a drone far from people, but the ones that get through end up over a city, low and close to buildings, and that's where the defense is weakest on purpose. Ukraine's technology adviser said this week that low drones over Kyiv must not be shot down because of the risk to people, and on Wednesday the Air Force said some drones it did shoot down still fell inside the city. So why is it still hard? Seeing a drone at rooftop height takes many small sensors spread across a city, each with its own blind spots behind buildings. Shooting one there means bullets and fragments coming down on streets, and a drone that's hit can still bring its warhead down with it. Jamming can make a drone wander, but a wandering drone with a warhead still lands somewhere. And the alternative, stopping everything farther out, takes earlier warning and more interceptors, both of which are short. The people who carry this decision are the gun crews and controllers on the edge of the city, choosing in seconds between a shot that might hurt people and letting the drone go where it was aimed.
