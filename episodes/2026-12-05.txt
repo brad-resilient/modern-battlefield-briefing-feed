@@ -1,0 +1,69 @@
+Good morning Brad, this is your Modern Battlefield brief for Saturday, December fifth.
+
+Russia hit Ukraine overnight with ballistic missiles, cruise missiles and more than a hundred jet-powered drones, and once again nobody has said how many of the ballistic missiles were stopped. Missiles also struck Kaniv on the Dnipro River, closing the dam crossing that drivers were sent to after Cherkasy's crossing was knocked out on Tuesday. And we finally have a first account of Thursday's congressional briefing on Ukraine's battlefield medicine, where the head of a rehabilitation center said eighty-five percent of the wounds it treats come from drones.
+
+Last night.
+
+The attack started at six thirty Friday evening. Russia fired Iskander, S-400 and Zircon ballistic missiles from the Bryansk and Kursk regions, twenty-five Kh-101 cruise missiles, and a hundred twenty-three drones, a hundred five of them jets. Ukraine's Air Force says all twenty-five cruise missiles were brought down, along with ninety-two drones, seventy-three of them jets. That's a jet stop rate of about seventy percent, down from about seventy-six the night before, and jets made up about eighty-five percent of the drones, up from seventy-two. There were hits at thirty-six locations. The report gives no count at all for the ballistic missiles.
+
+In Kyiv, the mayor said drones came first Friday evening and ballistic missiles after. At least two people were killed and eleven or twelve wounded, two sixteen-year-olds among them, and the central office of the public broadcaster Suspilne was damaged, with no staff hurt. One person was killed in the Khmelnytskyi region. And two jets flew all the way to Zakarpattia, on the Hungarian and Slovak borders. One was knocked down by jamming and one by a mobile fire team.
+
+Two things stand out. Stopping every cruise missile is good news, but the ballistic missiles are the threat only a few Patriot-class interceptors can stop, and on Tuesday the count was zero of four. And jets reaching the far western border means no region can do without some defense against them.
+
+Another crossing closed.
+
+After eight on Saturday morning, the Air Force warned that ballistic missiles were heading for Kaniv, and that cruise missiles first aimed at Cherkasy had turned toward it. The regional governor, Ihor Taburets, said Kaniv came under a massive attack with several types of missiles, that infrastructure was damaged, and that traffic across the dam has been stopped. Monitoring channels report a probable hit on the Kaniv hydroelectric plant, which officials haven't confirmed.
+
+Here's why that matters. When Cherkasy's dam road was knocked out on Tuesday, the detours went through Kaniv and Svitlovodsk. One of those two is now shut too. Crossings over a river that wide are few and fixed, so every closure pushes trucks, repair crews and ambulances onto the next one, and the next one becomes the obvious target. On Tuesday the Air Force said it didn't have enough missiles to cover even Cherkasy.
+
+The Helsinki Commission briefing.
+
+On Thursday the congressional Helsinki Commission held its briefing on Ukraine's battlefield medicine. A legislative news service published the first account on Friday. I haven't been able to review the recording, so this is secondhand.
+
+Daniel Solchanyk, health director of the Ukrainian-American group Razom, said American military medical doctrine assumes we control the skies, and warned that "America's next war will look more like Ukraine than Afghanistan." Solchanyk asked for funding for prolonged casualty care and for continuing medical education. Olga Rudneva, who runs the Superhumans Center, a rehabilitation hospital for amputees and other badly wounded soldiers, said eighty-five percent of the wounds the center treats come from drones. Rudneva also said, quote, "we don't really accept foreign blood in Ukraine," because of national rules on donations, and that some patients arrive having had fifteen to twenty transfusions. Doctor Jeffrey Young, the Virginia trauma surgeon, cited the World Health Organization's count of more than three thousand three hundred attacks on health care in Ukraine since 2022, and said a registry that feeds outcome data back to surgeons would help with burnout.
+
+Fifteen to twenty transfusions for one patient, drawn from a blood supply a country at war has to fill from its own people.
+
+A Kyiv hospital.
+
+Doctors Without Borders reported on a Kyiv hospital it supports after Wednesday's daytime attack, which killed nine. Nine of the wounded came to this hospital, three of them to intensive care. The group says it has treated more than twenty patients from jet-drone attacks there since the fall, and that amputations of arms and legs have exceeded the hospital's capacity. And because the bridges keep getting struck and closed, its teams on the left bank sometimes wait hours for an attack to end before they can cross to reach patients. City hospitals are now taking battlefield blast wounds in daytime batches, and the people who bring care are stuck behind the same closed bridges.
+
+Research: after the tourniquet.
+
+A study from Zaporizhzhia Military Hospital, published in March in the Journal of Clinical Medicine and new to our archive, looked at a hundred twenty soldiers with leg wounds whose tourniquets had been on for a median of four hours. Some got early intravenous fluids to protect against muscle-breakdown toxins before the tourniquet came off. Compared with standard care, that group had less kidney failure needing dialysis, about thirty-six percent against forty-seven, fewer amputations, about twenty against twenty-six, and about half the deaths, eleven and a half percent against twenty-one. The raw differences only became statistically significant after adjusting for how shocked patients were on arrival, and it's one hospital, not randomized, so the authors call it a starting point.
+
+We've reported before that more than sixty percent of Ukrainian tourniquet casualties now arrive after the three-hour safe window. This is the next problem down the line. When evacuation takes hours, the danger moves from bleeding to the moment the tourniquet comes off, and handling that needs fluids, lab work and dialysis that are far behind where the casualty waits.
+
+Every transmitter is a target.
+
+At a conference in Germany, leaders of the Army's 2nd Cavalry Regiment and V Corps described folding the regiment's counter-drone project, called FlyTrap, into the corps' electronic warfare network. The corps' electromagnetic activities director, Colonel Kirk Daniels, said adversaries "routinely scan the spectrum" with ground-based direction-finding arrays, and that their sensing network drives their drone screen. The regiment now practices using decoy emitters to flood those sensors with false targets. The regiment's senior enlisted leader, Command Sergeant Major Jesse Clark, said it has been a while since a lot of soldiers and leaders have used a map and compass, and that units need to train for losing GPS and radios.
+
+Drones over American bases.
+
+DefenseScoop reports the Air Force is extending, by up to two million dollars, a prototype that analyzes data from base counter-drone sensors for Air Mobility Command. The telling part is how it works now: sightings get logged in spreadsheets, rebuilt as slides, and junior personnel connect the dots by hand. A company chief executive relayed that the commander of Northern Command puts incursions at one to two a day across military installations, and the Inspector General has visited ten bases that had them. Seeing a pattern across bases takes data that today sits in separate spreadsheets.
+
+Hormuz.
+
+Central Command says an American aircraft destroyed a second Iranian mine-laying sea drone on Thursday, four days after the first. Iran's Revolutionary Guards claim three tankers hit mines since Thursday night; none of this week's claims has been confirmed. A mine-laying drone has to be caught before it drops anything, because clearing a lane afterward is slow and it only takes one missed mine. On the New York Times report about the Patriot radar, the Pentagon still says only that most of it is inaccurate.
+
+Money and Congress.
+
+A House Homeland Security subcommittee will hold a hearing on December tenth on drone threats to critical infrastructure, with lessons from Ukraine, Iran and the World Cup, where federal agencies seized more than seven hundred drones this summer. Local police can now be certified to take drones down themselves, and the government expects about fifteen hundred agencies certified within two years. The hard part is that authority is spreading faster than training, and most of what police will see are careless hobbyists, not attackers.
+
+Quick follow-ups: the Patriot batch for Ukraine is still unapproved, Germany hasn't said how many IRIS-T missiles it lent, and there's nothing new on the Oasis mall, Port Shuaiba hearings, Lakenheath or Starlink.
+
+One thing to think about.
+
+Today's thought is crowding in the radio spectrum, and units jamming their own drones and radios.
+
+Picture a few kilometers of front. In that strip you might have dozens of drone teams, each flying on a handful of common frequencies, plus jammers meant to stop enemy drones, plus radios, plus satellite terminals. A jammer is just a loud transmitter. It floods a band with noise, and it can't tell a friendly receiver from an enemy one. Radio power falls off with distance, so the receivers closest to your jammer, which are usually your own, get hit hardest.
+
+The United States has been here before. During the roadside-bomb years, jammers fitted to vehicles in Iraq and Afghanistan sometimes blocked the radios of the units they were protecting, and interfered with GPS and with control links for small drones. Some troops had to choose between talking and being protected.
+
+Who's stuck with this now? Ukrainian brigades, whose leaders have to check what's being jammed before every operation. American and NATO units, which are pushing jammers and counter-drone gear down to platoons and battalions as fast as they can. And as we heard this morning, every one of those emitters is also something the enemy can find quickly.
+
+What's been tried? Frequency plans that assign bands to each team. Spectrum checks before a mission. Fiber-optic drones, which can't be jammed by either side. Turning things off and fighting quieter.
+
+Why is it still hard? Because the physics doesn't bend. A jammer has to cover a wide band to catch drones it can't predict, and a wide band covers friends too. A frequency plan is only as good as the list of who is transmitting where, and that list goes stale within hours as units move and swap gear. Coordinating to avoid interference means talking more, which gets you located. And cheap drones from many makers crowd into the same few bands. Nobody has a clean answer yet for how a unit can protect itself electronically without blinding itself.
+
+That's your brief. Have a good Saturday.
