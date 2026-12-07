@@ -1,0 +1,77 @@
+Good morning Brad, this is your Modern Battlefield brief for Monday, December seventh.
+
+Here's the top line. Ukraine's top commander says his air defenses stop at least eighty percent of Russia's jet-powered drones, and calls the twenty percent that get through "a bloody awful situation"; overnight the rate slipped to about seventy-two percent. A paper by thirteen American military doctors says the medical system for the Iran war was built for the anti-ISIS fight, and was swamped by concussions and stress from constant drone and missile threat. And off the coast of the United Arab Emirates, a tanker crewman has been killed, while the United States now says the F-16 lost near Hormuz was brought down by another American aircraft.
+
+This covers Friday morning through this morning.
+
+The overnight raid.
+
+From six o'clock Sunday evening, Russia launched one hundred fourteen drones, seventy-eight of them jet-powered Shaheds. Ukraine's Air Force says it brought down or jammed eighty-eight, including fifty-six of the jets. That's about seventy-two percent of the jets, down from about eighty the night before, and this time jets were more than two-thirds of the raid. Drones hit nineteen places. In Kryvyi Rih one person was killed and six injured in an apartment building, and in Kharkiv about ten people were hurt, including a child and a thirteen-year-old boy.
+
+The pattern this week is clear: when jets are most of the raid, more get through.
+
+One analyst view worth hearing. A weekly drone newsletter cites analyst Ivan Luzghin arguing that Russia's daylight jet-drone raids on Kyiv last week were partly a test of artificial-intelligence guidance. The same newsletter says a drone called the Molniya-thirteen is being mass-produced and used near the front against shelters because it carries a bigger warhead. That's an interpretation, not a confirmed fact, but if it's right, dugouts built against small drone warheads need to be rebuilt stronger, while under fire.
+
+What Ukraine's commander says is still broken.
+
+On Sunday, Ukraine's Armed Forces Day, Commander-in-Chief Mykhailo Drapatyi laid out four air-defense problems.
+
+First, the small first-person-view drones and Molniya-type drones that hit troops, supply runs and people living near the front.
+
+Second, the jet Shaheds. At least eighty percent are stopped, and he said Ukraine's F-16s shoot down about forty percent of them. But, in his words, "we are now waiting for an inexpensive, mass-produced means of interception." Six Ukrainian makers are working on it. One of them, Wild Hornets, says its Sting S interceptor finished a first round of combat testing and destroyed about ten jet drones; it hasn't released speed, cost or quantities.
+
+Third, ballistic missiles. "We certainly have problems with the supply of surface-to-air guided missiles," he said. Ukraine says it has destroyed or damaged thirteen Russian launchers since August, out of about seventy it believes are in occupied Ukraine.
+
+Fourth, the older propeller-driven Shaheds, where Ukraine stops ninety-five to one hundred percent in good weather.
+
+The hard part is that each threat needs a different answer. Fighter jets and missiles are carrying the load against jets, and those are the same scarce missiles needed for ballistic defense.
+
+Hunting the sensors.
+
+Ukraine's defense ministry says that in November its drones hit seventeen Russian air-defense, radar and electronic-warfare systems: five missile systems, seven radars and five jammers, including one used against Starlink. It also lists thirteen drone command posts and two groups of drone operators. The ministry's logic: each kill "creates gaps in Russia's radar coverage." A Ukrainian partisan group, a source to treat with caution, claims Russia is pulling special-forces soldiers off reconnaissance to staff mobile anti-drone teams near Zaporizhzhia because its regular air defense can't keep up. Hold on to the radar part; I'll come back to it at the end.
+
+Hormuz.
+
+Off the UAE's east coast, the tanker Andromeda was hit by an explosion at the bow early Friday as it prepared to leave Fujairah. A Romanian seafarers' union says a Filipino navigator was killed and a Romanian officer wounded in the foot. On Sunday the United Kingdom's maritime trade office reported another tanker struck at anchor off Khor Fakkan, with the crew safe. That's five attack warnings off that coast since Friday, with no ships or attackers named. Iran's navy claims a tanker hit mines, and the Revolutionary Guard claims it seized an unmanned American vessel. Neither is confirmed.
+
+These crews are civilians sitting at anchor with no defense and only the first aid on board, and the official advice is to "transit with caution."
+
+The F-16.
+
+On the F-16 lost Friday near Hormuz: reports now say it went down after what the Pentagon calls "incorrect targeting" by another American aircraft. Spokesman Sean Parnell says the department will use that phrase in place of "friendly fire" from now on. Central Command says a full investigation is under way and the pilot is in good condition. Iran first claimed a shoot-down, then withdrew it. This is at least the second time in this war that American jets were downed by friendly forces, after Kuwaiti forces brought down three F-15Es in March. When the sky is full of drones, missiles and your own fighters, a pilot may have seconds to decide what a radar track is.
+
+Counter-drone for troops on the move.
+
+Elbit, the Israeli defense company, showed a small interceptor called Iron Hawk, about the size of a forearm, launched from a container on a vehicle or at a fixed site, with a reach of a few hundred meters. Elbit won't say whether Israel's forces use it. And the Army signed a three point seven million dollar prototype deal for up to three hundred counter-drone interceptors for its forces in Europe and Africa, after testing in Jordan. Units on the move can't bring radars and missile batteries along, so the last defense has to be small and close, with seconds of warning. And three hundred is a test batch next to the thousands of drones a front sees in a week.
+
+River crossings.
+
+Zaporizhzhia's dam crossing and city bridges were shut again Sunday during attacks and reopened at seven in the evening. Ukraine's interior minister has said police will now routinely close bridges over the Dnipro during high-level air-raid alerts, after Kyiv shut all its bridges on December first; he says it saved drivers' lives. What the report doesn't say is whether ambulances can cross. Closing a bridge protects the people on it and stops everyone else who needs to get across.
+
+Casualty care.
+
+Now the research item. Thirteen military doctors, with Central Command's medical leaders, wrote a lessons paper for the Army journal Military Review on the Iran war, reported by Task and Purpose. The numbers: thirteen American deaths, four hundred thirteen wounded in action, most lightly and ninety percent back to duty. Seventy-one were evacuated for battle injuries, and eighty-seven percent of those were concussions or traumatic brain injury. There were one hundred forty-seven evacuations for mental health, which the authors tie to the "constant threat" of drones and missiles. After some missile strikes more than two hundred troops needed brain-injury screening, which "far exceeded" what the medical teams on the ground could handle.
+
+What went wrong: the plan was adapted from the anti-ISIS mission, built for small numbers of wounded. A few main medical supply hubs were hard to resupply and were targeted early. Spreading units out to survive also spread out surgeons and mental-health care. And lessons from Iraq, Afghanistan and Ukraine had to be relearned. The authors call for "a fundamental departure from legacy paradigms."
+
+Why it's hard: the injuries this war produced most, concussions and stress, are the hardest to see and slowest to screen. And dispersal, the main defense against drones, works against concentrating medical care. That fits what Port Shuaiba's soldiers described: no doctor and one ambulance.
+
+Money and Washington.
+
+Government funding runs out Thursday, December eleventh, and there's no deal. Some Senate Democrats won't back another short-term bill that keeps paying for the Iran war; the White House wants five billion dollars for Golden Dome missile defense in any stopgap. The roughly sixty ally-funded Patriot interceptors for Ukraine still hadn't been signed off as of Sunday. One outside estimate cited by Euromaidan Press says Ukraine shot down only about eight of every hundred Russian ballistic missiles from September to late November; treat that as an estimate, but it shows why those Patriots matter. Wednesday's House homeland security hearing now has a title, on drone threats to critical infrastructure with lessons from Ukraine, Iran and the World Cup, but still no witness list. And missile maker Covenant raised five hundred million dollars to build long-range missiles, with its largest plant in Leipzig, Germany.
+
+Quick follow-ups: Germany still hasn't said how many IRIS-T missiles it lent; the Defense Innovation Unit's strike-drone challenge closes today; no hearing yet on Port Shuaiba; nothing new on Starlink and Iran, Lakenheath, lasers, the Helsinki Commission recording, or the FCC order.
+
+One thing to think about.
+
+Today's thought is protecting radars and other sensors that have to transmit to work.
+
+A radar sees by sending out energy and listening for the echo. That signal is also a beacon. Anyone with a receiver can find it, and a drone or missile can follow it home. So both sides now go after sensors first. Ukraine says it hit seven Russian radars in November. In the Iran war, Iran's first strikes went at American radars, and at Port Shuaiba no sensor saw the drone that killed six soldiers.
+
+Who's stuck with this? Air-defense crews who have to keep the radar on to protect everyone else. Base defenders who depend on a handful of radars. Electronic-warfare and drone teams, whose own signals give them away too.
+
+What's been tried? Moving the radar often. Switching it on only when needed. Decoys that emit fake signals. Earth berms and shelters. Passive sensors that only listen, like acoustic and radio detectors, and networks of many cheap sensors instead of one big one.
+
+Why is it still hard? Because every fix costs coverage. A radar that's moving or switched off isn't watching, and that's exactly when a drone gets through. Shelters can protect the truck but not the antenna, which has to see the sky. Passive sensors miss quiet threats, like fiber-optic drones that send no radio signal. And good radars are few, expensive and slow to replace, so losing one opens a gap that may last months. Nobody has solved how to keep watching without telling the enemy where you are.
+
+That's your brief. Have a good Monday.
