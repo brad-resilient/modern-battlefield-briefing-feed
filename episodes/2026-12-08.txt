@@ -1,0 +1,75 @@
+Good morning Brad, this is your Modern Battlefield brief for Tuesday, December eighth.
+
+Here's the top line. Ukraine's commander-in-chief says the wounded now have to be flown out of parts of the front, because, in his words, "the kill zone has expanded, and you simply can't go in by vehicle." Off the United Arab Emirates and in the Strait of Hormuz, about six ships have been hit in roughly three days, now including a gas carrier left burning, and nobody has claimed it. And the Army's released report on the Port Shuaiba drone strike blacks out how many soldiers were wounded, while saying casualty evacuation broke down.
+
+This covers Sunday morning through this morning.
+
+The overnight raid.
+
+From Monday evening, Russia launched one hundred twenty-nine Shahed-type drones, seventy-six of them jet-powered, plus decoys. Ukraine's Air Force says it brought down or jammed ninety-six, including fifty-four of the jets. That's about seventy-one percent of the jets, almost exactly where it was the night before. Drones hit fifteen places, and the early reports named no casualties.
+
+The number to hold onto: about twenty-two jets got past the defenses on each of the last two nights. Roughly three in ten jets are still not being stopped.
+
+Flying the wounded out.
+
+At his Armed Forces Day briefing on Sunday, Ukraine's commander-in-chief, Mykhailo Drapatyi, said the army will set up an experimental company whose job is evacuating wounded soldiers by air, able to move to whatever part of the front needs it.
+
+The reason is distance. Near Pokrovsk, the zone where drones hunt anything that moves reached twenty to twenty-five kilometers deep on each side by July. Ambulances and armored vehicles can't safely get in. So far the military has flown ten air evacuations, using heavy hexacopter drones and a purpose-built drone called StarGate, and evacuations by ground robot have tripled.
+
+He added a detail that matters a lot: operators of these air and ground robots need at least three months of training and practice. He didn't say how big the company will be, what it will fly, or what it will cost. He also said Ukraine's monthly losses are down twenty-five percent from four months ago, crediting staffing audits and reorganized assault units. Ukraine publishes no casualty totals, so that can't be checked.
+
+Why it's hard: ten flights is a small number next to the wounded a front produces in a week, each drone carries one person at a time, and the limit isn't only aircraft. It's trained people.
+
+Ships under fire.
+
+The attacks on shipping off the Emirates' east coast have spread back into the Strait of Hormuz itself. On Monday, an unidentified liquefied natural gas carrier heading out of the strait was hit by an unknown projectile about nine nautical miles northeast of Khasab, in Oman, and caught fire. The crew was reported safe. The same day a supertanker called the Tonga Prosperity was reportedly hit, possibly by a drone, without damage. A maritime trade publication counts about six ships struck in roughly seventy-two hours.
+
+On the tanker Nave Andromeda off Fujairah, where a crewman was killed, three crew were taken to hospital and two are now reported in critical condition. India's shipping minister says the twenty-three Indian sailors aboard the tanker Alexandra, hit at anchor off Khor Fakkan, are safe. The Joint Maritime Information Center keeps the threat at "severe."
+
+Nobody has claimed the attacks. Iranian state media say tankers hit mines. Separately, U.S. Central Command says it disabled a liquefied petroleum gas carrier in the Gulf of Oman on Sunday, after warning its crew, saying the ship was trying to slip the U.S. blockade.
+
+The hard part is for the crews. They're civilians, often at anchor where they can't maneuver, with only shipboard first aid and hours from a hospital. And with both sides striking ships, no one can say which threat they're guarding against.
+
+Port Shuaiba's redacted report.
+
+The Daily Caller News Foundation, a right-leaning outlet, reports that the roughly four-hundred-page Army investigation into the March first drone strike at Port Shuaiba in Kuwait, which killed six soldiers, redacts the number of soldiers wounded, along with their injuries and treatment, including whole pages.
+
+What isn't blacked out is telling. The report describes injuries "consistent with a blast exposure," including traumatic brain injury, limb wounds, smoke inhalation and eye injuries. It says the attack "prevented seamless execution of casualty evacuation procedures." Because American military hospitals in Kuwait had been closed when troops were pulled back before the war, the wounded went to Kuwaiti hospitals that, the report says, "do not operate under U.S. military protocols." One soldier told investigators that if the care had been there, Sergeant First Class Amor "would potentially still be alive."
+
+The whistleblower alleges some soldiers with shrapnel wounds were sent back to barracks for outpatient follow-up, and about ten days later in Germany ran into trouble because their wounds weren't documented as combat injuries. The Army hasn't responded to those questions.
+
+This connects to yesterday's paper by thirteen military doctors on the Iran war: most evacuations for battle injuries were for concussion, and screening demand swamped the teams. I found no official or congressional reaction to that paper yet. The lesson across both: a blast injury that isn't written down in the first hours is very hard to prove later, and that record decides care and benefits.
+
+Russia's Molniya drones.
+
+Ukraine's military intelligence published a detailed look at Russia's Molniya drone family. It lists at least six versions, including an interceptor and a four-engine Molniya-thirteen that carries thirteen kilograms. That's several times what a typical first-person-view drone carries. Intelligence names the main maker, Atlant-Aero, eighteen supplier companies and eighty employees, and says the electronics are standardized and mostly Chinese.
+
+Last week an analyst newsletter said the Molniya-thirteen is being used against shelters. That's still not confirmed. But a dugout built to stop small drone warheads may not stop one carrying thirteen kilograms, and with standard parts across six versions, Russia can switch roles fast.
+
+Listening for drones.
+
+Business Insider reported on a passive sensor network being used by one Ukrainian unit. It looks like a set of small trees, and it only listens for drone radio signals, so it doesn't give its own position away. The maker claims it can pick up small attack drones about thirty miles out, and a platoon commander says one operator can follow more than a dozen at once.
+
+But it can't hear fiber-optic drones, the ones steered through a wire, which emit no radio signal. An electronic-warfare officer said his unit already uses radio detection and video interception, and wants anything that eases the load on operators. The pattern is familiar: hiding your sensor solves one problem, the wired drone stays invisible, and more screens land on the same few people.
+
+Money and Congress.
+
+The Army awarded L3Harris a contract with a ceiling of up to five hundred million dollars for its camera-and-infrared sensor turrets for counter-drone work, tied to the homeland defense effort called Domestic Shield and Joint Interagency Task Force four-oh-one. Radars and radio detectors say something is out there; a camera is often what tells a defender what it is. That identification step is where both the Hormuz friendly-fire loss and the Port Shuaiba miss broke down, and cameras are limited by weather, range and the people watching them.
+
+In the Senate, Monday's test vote on the bill meant to carry a stopgap funding measure was postponed. Funding ends Friday. Democrats want to cut money for offensive operations against Iran, including the port blockade, in exchange for some extra munitions money, with exceptions for defending troops and evacuating Americans. House Majority Leader Steve Scalise opposes "tying the president's hands." Still no signature on the allied-paid Patriot missiles for Ukraine.
+
+And Thursday's House hearing on drone threats to critical infrastructure now has witnesses: the heads or security leads of four industry groups, for drone makers, fuel refiners, natural gas pipelines and commercial drone operators. No government or police witnesses are listed. These are the people who run the sites drones fly over, and who under current law can't take a drone down themselves.
+
+One thing to think about.
+
+Today's thought is the people problem behind every system we talk about: recruiting, training and keeping the specialists who run drones and air defense.
+
+Drapatyi said his evacuation drone operators need at least three months to train. A West Point essay this fall by an Army air-defense officer argued that America's real limit won't be missiles, but trained Patriot soldiers, and that the old cycle of deploy, reset, train "has gone from three steps to one: deploy." Russia planned about seventy-nine thousand drone specialists this year, and by its own count had trained a little over eight thousand by mid-year, about a quarter of the pace it needed. Last week Ukrainian partisans claimed Russia is pulling special forces off scouting to crew anti-drone fire teams. And the U.S. Army missed this year's goal for keeping first-term soldiers, at about ninety-one percent.
+
+Who's stuck with this? Unit commanders who get a new drone or radar but not the trained crew. Training schools already at full stretch. And the crews themselves, deployed again and again with little time home.
+
+What's been tried? Reenlistment bonuses for high-demand jobs. Growing the number of air-defense battalions. Running training schools around the clock. Pulling skilled people from other units.
+
+Why is it still hard? Because every one of those moves borrows from somewhere. A new battalion takes its instructors from the schoolhouse and its experienced crews from units already deployed. Rushed training produces operators who make more mistakes, and in air defense a mistake can mean a missed drone or a friendly jet shot down. The skills also go stale: drones change every few months, so last spring's training is out of date. You can build a drone in a day. You can't build an experienced operator faster than experience allows.
+
+That's your brief. Have a good Tuesday.
