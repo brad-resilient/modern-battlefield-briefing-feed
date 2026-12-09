@@ -1,0 +1,79 @@
+Good morning Brad, this is your Modern Battlefield brief for Wednesday, December ninth.
+
+Here's the top line. An official in Ukraine's Zaporizhzhia region says none of the twenty-four new underground shelters there can survive a direct hit, not even from the smallest guided bomb Russia drops every day. Ukrainian military surgeons report about thirty cases where blood given to save a soldier began destroying that soldier's own red cells, because nobody could test it first. And Qatar is blaming Iran for setting one of its gas carriers on fire in the Strait of Hormuz, while Iran claims seven tankers hit mines and the U.S. says that's false.
+
+This covers Monday morning through this morning.
+
+The overnight raid.
+
+Starting Tuesday evening, Russia launched seventy-six Shahed-type drones, every one of them jet-powered, along with ballistic missiles, including Iskander and Zircon. Ukraine's Air Force says fifty of the drones were brought down or jammed. That's about sixty-six percent, down from seventy-one the night before and the lowest since December second. Drones hit twenty-four places. Seven people were hurt in Zaporizhzhia and one in Chernivtsi, where a shopping center was hit. No count was given for the missiles.
+
+The thing to notice is that Russia sent only jets this time, and paired them with ballistic missiles. That forces defenders to spend scarce missiles and fighter time at once, and about twenty-six jets got through.
+
+Shelters that can't take a hit.
+
+On Monday the acting governor of Zaporizhzhia region told an investigative commission that twenty-four underground protective structures in the region are in use or about to open, and, in his words, "none of these defensive structures can withstand a direct hit, not even from the KAB-250s" that land there daily. That's a guided bomb of about two hundred fifty kilograms. When a threat appears, children are evacuated and classes stop.
+
+This follows two underground schools hit in five weeks. The first, at Komyshuvakha on November second, was used as a shelter and aid point; one Ukrainian outlet now puts the toll at seventy-two. That building met code, under a standard design handed to every region. It just wasn't designed for a direct hit from a three-ton bomb.
+
+Why is it hard? A shelter is built to protect against blast and fragments nearby. Surviving a direct hit takes depth and concrete that local budgets and building timelines can't deliver. So the real protection falls back on warning time, and on emptying the shelter before the bomb arrives.
+
+Blood that can hurt.
+
+This one is from the medical journal Critical Care, a letter from five Ukrainian military surgeons. They describe about thirty patients who got large amounts of group O whole blood that had not been tested for antibody levels, and about thirty cases of hemolysis, where the patient's red cells are destroyed. Several of those patients went into kidney failure.
+
+Some background. Type O whole blood is the closest thing to universal blood, and it's what medics want for a soldier bleeding to death. But some O donors carry high levels of antibodies that attack other blood types. The letter cites work finding up to nine percent of O donors are like that. The safe version, called low-titer O, requires testing each donor, and the authors say that testing capacity, and the cold storage chain, are limited. They also note stored whole blood loses much of its clotting power after about two weeks in the fridge.
+
+What their system does instead is lean on fresh, warm blood matched by type, drawn from soldiers on the spot in what's called a walking blood bank, and typed at the bedside with quick card tests. They call low-titer O a tactical bridge, not a full answer. They're honest that this is a letter, not a trial, and they can't prove the blood caused every case.
+
+Who's stuck? Medics far forward, choosing between untested universal blood, typing patients and donors under fire, or waiting.
+
+Carrying the wounded.
+
+A Ukrainian outlet, Frontliner, published first-hand accounts from medics of the forty-first Mechanized Brigade near Kupiansk. It's from late September, but it's new to us and it's the medics talking. Because drones destroy vehicles, they carry wounded soldiers on foot through forest, sometimes for kilometers. A paramedic says evacuation can take days, and one soldier got first aid only a few days after being hit.
+
+Another medic moved a casualty on a supermarket-style cart lined with sleeping bags. Fiber-optic cable left behind by Russian drones kept wrapping around the wheels, so it went two meters forward, one back. That trip took almost two days before a four-wheeler could take over. The brigade's medical officer, a pediatric surgeon for thirty years, says his section sometimes took more than fifty wounded a day, and that the problem used to be distance. Now it's whether anyone can cross that distance alive.
+
+The first recovery of a fallen soldier by drone.
+
+Related: a Ukrainian artillery unit released video of a heavy Ayudag-6 drone bringing back the body of a fallen soldier from a far riverbank no one could reach. It's called the first of its kind. It took about seven weeks of planning, several brigades, and artillery fire to keep Russian drone teams down long enough for the crossing. The Defense Ministry also says ground robots ran nearly thirty-two thousand logistics and evacuation missions in November, a record.
+
+Why it matters: the aircraft is the easy part. Coordinating units, fires and trained crews is the slow part, and that's the same bottleneck Ukraine's planned air-evacuation company will face.
+
+Blasts nobody counts.
+
+A Veterans Affairs study in the journal Military Medicine, reported this week, looked at one hundred ninety breachers and thirty grenade operators. It found that repeated blast exposure was linked to chemical changes in their DNA in areas tied to sleep problems, ringing in the ears, pain and post-traumatic stress, and to older biological age of their cells. The hard part: these blasts usually leave no visible injury and no record, so the number that may matter most, how many exposures you've taken, is the one almost nobody keeps.
+
+Ships and the Gulf.
+
+The gas carrier burning near Khasab, Oman, is the Qatari ship Umm Slal. Its operator says no crew were hurt. Qatar's foreign ministry blamed Iran, and the Gulf Cooperation Council asked the U.N. Security Council to act. Iran's forces claimed in four statements that seven tankers hit mines; U.S. Central Command says no ships hit mines in the strait. A maritime security center counts six ships attacked in the Gulf of Oman in two weeks.
+
+On the Nave Andromeda, the newest word I found is from Sunday: Romania says its injured officer is out of danger. Nothing newer on the second injured crewman.
+
+AI in the kill chain.
+
+Two items. The Army says Central Command forces field-tested something called Aided Target Recognition, built by the Army's command, control and sensors research center. It runs artificial intelligence on existing cameras to help counter-drone teams spot and track drones. An engineer said even top air-defense specialists struggled to track swarms without it. No accuracy figures were published, and the reports don't say who makes the final call to fire.
+
+In Ukraine, an interceptor from an American-Ukrainian company, Perennial Autonomy, used AI guidance to hit a jet-powered Russian drone head-on instead of chasing it. Jets fly over four hundred kilometers an hour, and a tail chase needs something faster still. Head-on leaves almost no time to aim, which is why it's being handed to software.
+
+Money and Congress.
+
+With funding running out Friday, top appropriators in both parties agreed Tuesday on a framework: two full-year bills, including military construction and veterans' affairs, and a stopgap for everything else to March nineteenth. Both chambers plan votes today. The Iran fight is being handled separately. A proposal from Senators Duckworth, Kaine and Merkley would bar money for offensive operations without approval from Congress and would count the naval blockade as offensive. Senator Collins is open to paying to rebuild munitions while barring money that extends the war. Senator Duckworth says the sides are "very close."
+
+The Netherlands added three hundred fifty million euros to buy U.S. weapons for Ukraine, for air-defense missiles, F-16 ammunition and drones. Still no signature reported on the allied-paid Patriot missiles.
+
+And one number from Reuters worth holding onto: the Army's ten counter-drone contracts in September were worth up to four point one five billion dollars, but committed only about fifty million at award. A ceiling is permission to buy, not a delivery.
+
+Tomorrow's House hearing on drone threats to critical infrastructure is still on, with the same four industry witnesses.
+
+One thing to think about.
+
+Today's thought: blood supply at scale.
+
+Who's stuck with it? Medics at the front, who need whole blood within minutes. Blood services, like Ukraine's, which takes no foreign blood, has seen demand rise about forty percent, and has lost three collection centers to strikes. And planners getting ready for a war where some wounded need fifteen to twenty transfusions, as a Ukrainian medical center told a U.S. congressional commission last week.
+
+What's been tried? Walking blood banks, where soldiers donate on the spot; the Navy is now making single blood bags for exactly that. A British airborne battalion has flown donor blood by drone, and the Army is testing blood-delivery drones. Low-titer O blood stored ahead of time. And DARPA, the Pentagon's research agency, is spending about seventy-three million dollars chasing shelf-stable blood, with a field target of twenty twenty-nine.
+
+Why is it still hard? Whole blood spoils in weeks and needs steady cold storage and power, which are exactly what drones target. The safe universal kind needs lab testing that a forward unit can't do, and today's letter shows what happens without it. Walking blood bank donors are the same soldiers who have to keep fighting, a little weaker after each donation. And the substitutes aren't ready: a large trial this fall didn't show whole blood beating blood components on survival in civilian trauma, and synthetic blood is still years out. The need is clear and urgent, but the supply depends on cold chains, testing and donors that a drone war keeps breaking.
+
+That's your brief. Have a good Wednesday.
