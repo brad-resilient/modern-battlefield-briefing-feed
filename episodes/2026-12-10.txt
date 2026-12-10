@@ -1,0 +1,79 @@
+Good morning Brad, this is your Modern Battlefield brief for Thursday, December tenth.
+
+Here's the top line. A Ukrainian assault brigade needed three days and four ground robots to bring out one wounded soldier, and almost everything that could go wrong did. A study of more than a hundred thousand post-nine-eleven veterans links repeated blast injuries to nearly three times the odds of dementia, while the Army is reportedly tracking blast exposure for fewer than two percent of the soldiers it has flagged as at risk. And Congress is stuck: the House passed a stopgap to March nineteenth, the Senate's bigger package failed over limits on the Iran war, and the money runs out just after midnight Saturday.
+
+This covers Tuesday morning through this morning.
+
+The overnight raid.
+
+Starting Wednesday evening, Russia launched one hundred five drones at Ukraine, eighty-seven of them jet-powered Shaheds. Ukraine's Air Force says it brought down or jammed eighty-one, including sixty-five of the jets. That's about seventy-five percent, up from sixty-six the night before. Drones hit somewhere between fourteen and eighteen places, depending on which report you read, and a few were still in the air at eight in the morning.
+
+A nine-point swing in one night tells you how much that number depends on where the jets fly and what's waiting for them. Even on a good night, twenty-two jets got through.
+
+Three days, four robots, one soldier.
+
+This is the casualty-care story of the day. A Ukrainian charity called Come Back Alive posted video from the ninety-second Separate Assault Brigade showing how they got one wounded soldier out.
+
+The first ground robot got tangled in wires, lost its load, and got stuck. On the second try, a Russian fiber-optic drone was lying in wait along the route. Ukrainians call these waiters: a drone that lands and sits until something comes by. A smaller robot, called RoboBro Junior, cut its control cable. The second robot reached the soldier, loaded him up, and then sank in mud with him on board. The troops moved him onto a third robot, this one draped in anti-drone netting, and it got him to the evacuation point while first-person-view attack drones, the small racing kind, went after it on the way.
+
+The video's own words: three days, three RoboBros and one RoboBro Junior, that is how much hardware it took to save one person. It doesn't say how badly he was hurt or whether he survived.
+
+Why it's hard. Robots are now how a lot of Ukrainian wounded leave the front. Ukraine ran a record of nearly thirty-two thousand robot missions in November. But here every stage failed once. Wire, mud, and drones parked on the route all stop machines, and the brigade only got through because it had spares. Meanwhile a soldier waited three days.
+
+Blasts and dementia.
+
+This is a research item, from the journal Alzheimer's and Dementia, by the Naval Health Research Center with Veterans Affairs and University of Washington co-authors. They used the Millennium Cohort Study, about one hundred sixteen thousand post-nine-eleven veterans followed from two thousand one to twenty twenty-four.
+
+People in jobs with routine low-level blast, meaning infantry, artillery, combat engineers and special operations, had sixty-two percent higher odds of dementia. People who reported repeated high-level blast injuries had nearly three times the odds of dementia and almost four times the odds of mild cognitive impairment. Army veterans had higher odds than Air Force veterans. And about two-thirds of the dementia cases were diagnosed before age sixty-five.
+
+The limits matter. Diagnoses came from health records, not testing, and blast exposure was partly self-reported. It shows an association, not proof of cause. But the pattern runs the way you'd expect: more blasts, bigger blasts, more risk.
+
+Stars and Stripes, citing a Government Accountability Office report from August, says the Army had started tracking blast exposure for fewer than two percent of about one hundred forty-two thousand soldiers identified as potentially at risk. The accountability office found the Pentagon set testing and tracking rules in twenty twenty-four without checking whether it had the staff to carry them out. Hold that thought; I'll come back to it at the end.
+
+Congress and the shutdown clock.
+
+On Wednesday the House passed a stopgap, three hundred forty-four to seventy-four, keeping most of the government at current funding through March nineteenth. The Senate tried to move a much bigger package, with tens of billions in emergency defense money and the annual defense policy bill. It failed, forty-five to fifty. Democrats want language barring offensive military action against Iran. Secretary of State Rubio said the White House won't accept limits on the president's authority, and the Senate majority leader called the Iran language the sticking point. Senator Susan Collins said, quote, I don't know what's going to happen now, I really don't.
+
+Funding lapses at twelve-oh-one Saturday morning. Reuters has reported on a draft Pentagon memo that, in a shutdown, would suspend all activity in support of Ukraine and start redeploying forces from Europe. And Zelensky told the Telegraph that Ukraine hasn't received any American anti-ballistic Patriot missiles since September. Still no signature reported on the roughly sixty allied-paid Patriots.
+
+Why it matters: interceptor buys, munitions rebuilding and new counter-drone programs all sit behind this fight, which is really about war powers.
+
+Today's House hearing.
+
+This afternoon at two, a House Homeland Security subcommittee holds a hearing on drone threats to critical infrastructure, with lessons from Ukraine, Iran and the World Cup. Witnesses are by invitation only and I couldn't find names or written testimony yet. Expect the seven hundred plus drones seized in World Cup restricted airspace this summer, and attacks on pipelines, ports and rail. I'll report what they actually said tomorrow.
+
+Nuclear base guards need the real drones.
+
+The Air Force squadron that guards the intercontinental ballistic missile fields around F. E. Warren Air Force Base in Wyoming wants to buy seven Chinese-made DJI drones, including two first-person-view kits, for force-on-force training and testing its defenses. Its justification says DJI has eighty to eighty-five percent of the world consumer market, has radio signatures and flight behavior American drones don't copy, and that, quote, failing to procure genuine DJI platforms introduces an unacceptable risk to nuclear security.
+
+Here's the problem. Detectors and jammers are tuned to specific signals, so guards who only practice against friendly drones are practicing against the wrong thing. But the drones a base most needs to train against are the ones its own rules otherwise ban, so every purchase takes a waiver and a paper trail.
+
+Europe rebuilds air defense in the units.
+
+Germany brought back its Army air-defense force on Monday, fourteen years after disbanding it, plus a counter-drone battery. The Army's top officer says every battalion will get a drone-defense platoon. But the Skyranger gun vehicles are running late, with one reportedly eighteen months behind for lack of production capacity, and the defense minister stressed ammunition, spare parts, people and training. Denmark has started receiving pickup trucks carrying a radar and Latvian interceptor drones to protect military sites. And Ukraine's maker of a roughly two-thousand-dollar interceptor called ZIRKA signed with Sweden's Saab to tie its interceptors to Saab's sensors, automating each step but keeping an operator's approval.
+
+A platoon in every battalion means hundreds of trained crews, rebuilt from a skill NATO armies let lapse a decade ago.
+
+The Gulf.
+
+Qatar sent formal letters to the U.N. Secretary-General and Security Council president over the attack on its gas carrier, the Umm Slal, calling it a serious escalation. I found no Security Council meeting or resolution. Iran's Revolutionary Guards now claim two more tankers exploded on Tuesday; nothing confirms it. U.S. Central Command says about forty-five hundred ships have crossed Hormuz under American protection since summer, without saying what that protection is. Maritime data show about thirty-three escorted crossings a day in early December, against a pre-war normal of one hundred thirty-eight. That gap is the measure of how much confidence has come back.
+
+Quick hits.
+
+Missiles reportedly hit the plant in Taganrog that makes Russia's Molniya drone, during the day shift. Ukraine hasn't claimed it. Russian officials report dead and wounded but didn't name the plant. It has reportedly been hit three times before this year and kept building.
+
+An analyst on social media argues Russia's army in Ukraine is shrinking for the first time, with up to three Russian soldiers killed for every one wounded. That ratio is what happens when the wounded can't be reached, the same problem Ukrainian medics describe from the other side.
+
+And Overland AI, which builds robot vehicles for resupply and casualty evacuation, raised three hundred sixty million dollars to build a factory. Its Marine Corps production contract grew to twenty-five million dollars when the Army's seventy-fifth Ranger Regiment was added. The Air Force also bought one laser weapon for testing, for about thirteen million dollars.
+
+One thing to think about.
+
+Counting blasts.
+
+Who's stuck? Unit leaders, medics, the industrial hygienists who are supposed to measure exposure, and eventually the veteran sitting in front of a doctor twenty years later with memory problems and no record of what happened to them. The Iran war's casualty system was swamped by concussions, and at Port Shuaiba even the wounded count ended up redacted.
+
+What's been tried? The Pentagon set rules in twenty twenty-four: baseline brain testing for high-risk troops, and tracking each person's blast exposure in a central database. Some units wear blast gauges. The VA is studying the biology, and this week's study adds a large cohort showing the dose pattern.
+
+Why is it still hard? Most blasts leave no visible injury, so there's nothing to treat in the moment and nothing that forces a record. Troops have every reason to say they're fine and stay with their unit. Gauges give a pressure reading, but nobody can yet say which reading is the one that hurts you. The tracking rules came without the people to run them, and the Army reportedly covers under two percent of those at risk. And on a drone battlefield, the blasts don't come on a training range schedule. They come at random, overhead, in the dark, to whoever happens to be there.
+
+That's your brief. Stay safe out there.
