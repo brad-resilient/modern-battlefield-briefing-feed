@@ -1,0 +1,71 @@
+Good morning Brad, this is your Modern Battlefield brief for Friday, December eleventh.
+
+Here's the top line. The Army's review of the Port Shuaiba drone strike blacked out how many soldiers were wounded, and the unredacted copy shows at least forty-three; on Thursday senators confronted the general who ordered that review. Ukraine's top military medic says there aren't enough combat medics, and the zone where vehicles get hit now reaches fifteen to twenty kilometers behind the line. And at Thursday's House hearing on drones over critical infrastructure, the chairman said the people who run refineries, pipelines and power plants have no legal authority to stop a hostile drone, while the Senate votes today on a stopgap to keep the government open past midnight.
+
+This covers Wednesday morning through this morning.
+
+Port Shuaiba: forty-three wounded.
+
+On March first, an Iranian one-way attack drone hit Port Shuaiba in Kuwait and killed six Army Reserve soldiers. The Army's review, nearly four hundred pages, came out heavily redacted, including the number of wounded. The Washington Post has now seen an unredacted copy: at least forty-three US troops were wounded.
+
+On Thursday, Lieutenant General Patrick Frank, who ordered that review, sat for his confirmation hearing to lead Northern Command and the North American Aerospace Defense Command. He said the wounded count was classified, and that he was uncertain who decided to black it out. Chairman Roger Wicker told him, you've dodged it now three times. Senator Jack Reed pointed out that Frank wrote the performance ratings for the colonel who ran the review. Senator Angus King called the review meaningless and told him, you were the general in charge. Senator Mazie Hirono asked for the Pentagon's inspector general to investigate.
+
+Frank said he pulled seven thousand five hundred troops out of Kuwait early in the war, and would have closed Port Shuaiba too if he had judged it a serious target. The review concluded every effort was made, recommended no discipline, and admitted radar never saw the drone coming. One wounded officer, Major Stephen Ramsbottom, has told Congress the site lacked proper overhead protection.
+
+Why it's hard. Forty-three wounded is a mass-casualty event, at a site without overhead cover. Hiding the number keeps that lesson from every other unit sitting at a port or a logistics yard in drone range. And the same chain of command that ran the defense also reviewed it.
+
+The second leg of evacuation.
+
+This is the casualty-care story. Brigadier General Kostiantyn Humeniuk, who commands Ukraine's Medical Forces, spoke on Wednesday. He said ground robots are now the most effective way to get wounded out, usually two soldiers per robot. But, in his words, there are not enough combat medics.
+
+The bigger gap comes next. Getting a casualty from the first aid point to a hospital needs armored vehicles with electronic-warfare protection, and Ukraine is badly short of them, because the zone where vehicles get hit now runs fifteen to twenty kilometers deep. Not long ago the dangerous stretch was five hundred meters to a kilometer. Work has restarted on requirements for unmanned evacuation vehicles, with a target of about forty-five days. On staff: they need operating-room nurses, anesthesiologists and trauma surgeons, people are on round-the-clock duty, and some doctors are leaving. He also said draft medical boards are passing people with chronic illnesses who then get discharged within months. On the bright side, forty-six percent of wounded returned to duty in the first nine months of the year.
+
+Same day, Ukraine's military ombudsman honored the ground-robot company of the ninety-second Assault Brigade, the unit from yesterday's three-day evacuation. It has brought out one hundred fifty-seven wounded this year. Each run takes more than ten people for planning, prep, reconnaissance, cover and driving. Its commander said, there have been evacuations where we've lost four platforms, even five.
+
+Why it's hard. The robots solve the first kilometer. The next fifteen or twenty need armor, jamming protection and crews that don't exist in enough numbers. And every single robot run ties up a team of ten.
+
+Who can stop a drone at home.
+
+The House Homeland Security subcommittee on transportation and maritime security held its drone hearing Thursday afternoon. The witnesses were all from industry: Brett Feddersen of the Association for Uncrewed Vehicle Systems International, Jeff Gunnulfsen of the American Fuel and Petrochemical Manufacturers, Maggie O'Connell of the Interstate Natural Gas Association of America, and Lisa Ellman of the Commercial Drone Alliance. No government witness appeared. Their written testimony hadn't been posted and I couldn't find any account of what they said, so I'll follow up.
+
+What is on the record is Chairman Carlos Gimenez's opening. He said private operators lack the legal authority and tools to detect, track and mitigate a malicious drone. He pointed to the Iranian strike that killed six soldiers, said a rogue actor could copy and paste Ukraine's drone tactics cheaply, and asked Congress to consider giving qualified infrastructure operators authority to take drones down, with oversight. His line: it's not whether, it's when. I'll come back to this at the end.
+
+Hormuz: asking crews to take more risk.
+
+In London on Wednesday and Thursday, the Defense and Energy Departments hosted about a hundred oil, shipping and insurance people behind closed doors. Central Command's Rear Admiral Adan Cruz promised more protection for tanker-to-tanker transfers in the Gulf of Oman, though not inside Hormuz itself. An Energy Department adviser suggested owners unwilling to sail could sell their ships to someone with more appetite for risk. One insurance attendee answered that the only number that matters is the number of ships getting hit. More than a hundred thirty ships have been attacked in the strait this year and three sunk.
+
+At the UN, Greece and Bahrain launched a twenty-one-country group on freedom of navigation. There's still no Security Council action on the burning Qatari gas carrier.
+
+Why it's hard. The people carrying the risk are merchant crews, not the officials asking them to sail, and escorts can't be everywhere.
+
+Don't shoot the scout.
+
+A practitioner view from Major Serhii Khomchyn, a Ukrainian air-assault training officer. He says a front-line unit that shoots down nothing all day may simply be well hidden. His question: is there any point in revealing your position by shooting down a reconnaissance drone that hasn't found you? And when a unit does shoot well, Russia now lays remote mines around it, so supply routes have to be checked before robots carry ammunition in.
+
+Why it's hard. Every shot is also a signal, and success brings a new danger to the people and robots who resupply you.
+
+Air defense, near and far.
+
+Thursday evening, ballistic missiles hit Kyiv again, including the Southern Bridge, which was already limited to light traffic one way after November strikes. Three people were hurt. President Zelensky said lives would have been saved if partners had signed off on the delivery of Patriots, and that America not making these decisions says it all. About sixty allied-paid Patriot interceptors still await a Pentagon signature.
+
+France says four Tiger attack helicopters, armed with cannon and Mistral missiles, worked well against waves of Iranian drones in the Gulf, though it gave no numbers or costs. Germany showed a mock-up of its new short-range missile vehicle, but the first prototype isn't due until May twenty twenty-nine.
+
+Quick hits.
+
+Ukraine's General Staff confirmed it hit the Molniya drone plant in Taganrog, destroying three workshops. Russia's regional governor now reports eight killed and seventy-seven injured. It's at least the fourth reported strike on that plant this year.
+
+A small study in the journal Military Medicine, from West Point and the Army's Soldier Center: fifty-two combat lifesaver students trained on either a real tourniquet or a trainer that doesn't hurt the person wearing it. Results were the same. Tourniquet skill fades and real ones hurt, so troops rarely practice on people. This is a small, classroom-only result.
+
+And money. The Senate votes today on the House stopgap, current funding to March nineteenth. Minority Leader Chuck Schumer called it a viable solution. The fight over limiting the Iran war moves to the defense policy bill, and the stopgap carries none of the reported two hundred billion dollar Iran war request. If it passes, the Pentagon's draft plan to halt Ukraine support never kicks in, but new counter-drone programs stay frozen until March.
+
+One thing to think about.
+
+Who is allowed to take down a drone over a refinery.
+
+Who's stuck? The security team at a refinery, a gas compressor station, a power plant or a water works. They can see a drone over the fence. Legally, they can't touch it. The local police can, but only officers who've been through federal certification, and as of mid-November there were about a hundred twenty-five of them from ninety-five agencies across the whole country. During the World Cup, authorities seized more than seven hundred drones from restricted airspace, and that was with planning and federal help.
+
+What's been tried? Congress gave federal agencies takedown authority in twenty eighteen. Last year's defense bill, the SAFER SKIES Act, extended it to trained state and local police. The FCC has said police jamming under that law isn't illegal interference. FEMA is handing out grants for detection gear. The FAA has proposed rules to restrict airspace over critical sites. And Thursday's chairman wants Congress to consider letting qualified operators do it themselves.
+
+Why is it still hard? Taking down a drone means jamming radio, taking over its controls, or hitting it, and all three can harm someone else: an airliner's signal, a cell network, the people below. A drone knocked out over a refinery still falls on a refinery. Most drones near a fence are hobbyists, and a guard has seconds to tell the difference. Private contractors can't even get certified under the current law. And there are thousands of miles of pipeline and far too few certified officers to stand on them. In Ukraine and the Gulf, the answer to that has been soldiers. At home, the law hasn't decided who it should be.
+
+That's your brief. Stay safe out there.
