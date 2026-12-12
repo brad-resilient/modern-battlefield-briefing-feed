@@ -1,0 +1,83 @@
+Good morning Brad, this is your Modern Battlefield brief for Saturday, December twelfth.
+
+Here's the top line. The government did not shut down: the Senate passed the stopgap eighty-two to fourteen on Friday night, so troops get paid and Ukraine support keeps flowing, but new counter-drone programs stay frozen until March. In Kyiv, a car bomb killed a Ukrainian brigadier general and three others, and in Zaporizhzhia strikes on two buses killed twenty-five, with more strikes landing near the rescuers. And we now know what two of the industry witnesses asked Congress for at Thursday's drone hearing: legal power for trained security staff at refineries, pipelines and ports to stop drones, and a law that says they can at least look for them.
+
+This covers Thursday morning through this morning.
+
+The shutdown that didn't happen.
+
+Friday night the Senate passed the House stopgap eighty-two to fourteen and sent it to the President, who had said he'd sign it. No lapse was reported at midnight. The bill keeps most of the government at current levels through March nineteenth, fully funds military construction and Veterans Affairs for the year, and adds money for Navy shipbuilding and military cyber and artificial intelligence programs.
+
+What it leaves out matters just as much. There's no money from the White House's Iran war request, no defense policy bill, and no limits on offensive operations against Iran. Majority Leader John Thune said, I'm disappointed that we're not doing more today. Separately, on Thursday the House voted two hundred thirteen to two hundred eight to direct the President to pull US forces out of hostilities with Iran.
+
+So what does it mean? Troops are paid on time. The Pentagon's draft plan to suspend Ukraine support during a shutdown never kicks in. But under a stopgap, the Pentagon generally can't start new programs, so counter-drone efforts like the Army's next short-range air defense increment wait until at least March. And the interceptors and munitions burned in the Iran war still aren't paid for.
+
+What the drone industry asked Congress for.
+
+Trade press now has testimony from two of the four witnesses at Thursday's House Homeland Security drone hearing.
+
+Brett Feddersen, who runs the Association for Uncrewed Vehicle Systems International, asked Congress to give trained, certified security staff at designated critical sites, meaning ports, pipelines and power plants, what he called broad detection and narrow mitigation authority. That would come with federal certification, mandatory incident reporting, coordination with the Federal Aviation Administration, limits on data, and an expiration date. He also wants counter-drone grants renewed past the one-time five hundred million dollars and a national requirement to report drone incidents. He said about ninety percent of counter-drone work is just knowing what's in the air, not shooting anything down. Pointing to the World Cup, where teams caught nearly seventeen hundred drones flying illegally, he said, the gap is closing for events and widening for infrastructure.
+
+Lisa Ellman of the Commercial Drone Alliance went a step further back. Her first ask was a law saying infrastructure owners can detect drones over their own facilities without legal doubt. Right now, some aren't sure even that is allowed.
+
+I couldn't find what the refinery witness, Jeff Gunnulfsen, or the natural gas pipeline witness, Maggie O'Connell, said. Their testimony isn't posted anywhere I could reach.
+
+Why it's hard. The people guarding a refinery fence aren't sure they can legally watch the sky, let alone act. Every fix on the table, certification, reporting, sunsets, test ranges, takes years and money. And no government witness was there to say whether they'd accept private operators doing this.
+
+A general killed in Kyiv.
+
+Friday, a car exploded on a central Kyiv street lined with hotels, restaurants and government offices. Four people died. A law-enforcement official named them as Brigadier General Serhii Sirchenko, deputy commander of Operational Command North, Lieutenant Colonel Bohdan Kalyniuk, Major Viktor Romaniuk, and a former National Guard member. Prosecutors called it an act of terrorism and Ukraine's security service blamed Russia. The Institute for the Study of War assessed it was likely Russian agents, and called it the first time Russia has killed a Ukrainian general officer in the full-scale war. The official cause is still under investigation.
+
+Why it's hard. Force protection behind the line isn't only about drones. Senior officers have to move, meet and live in a city of millions. A parked car is as hard to screen as a small drone is to see, and heavy security slows the work and draws attention to exactly who you're protecting.
+
+Two buses and the rescuers.
+
+Same day in Zaporizhzhia, a Russian drone hit a minibus and killed five. Hours later a city bus was hit, killing twenty and injuring eleven, including a child. President Zelensky said more strikes landed near the bus while crews were treating the wounded, what's called a double tap. Hours after that, according to President Trump and a Kremlin aide, Vladimir Putin agreed to two short truces, New Year's and Orthodox Christmas, with a prisoner exchange of about seventeen hundred each tentatively set for next week.
+
+Why it's hard. The minutes after a strike are when lives are saved, and also when rescuers are most exposed, because the attacker knows exactly where they'll be. Wait for the sky to clear and the wounded bleed. Go in fast and you may add to the toll. A few days of truce don't change that.
+
+Two nights of strikes.
+
+From Thursday evening into Friday, Russia launched thirty-three Kh-101 cruise missiles, of which twenty-nine were downed, plus other missiles and ballistic missiles, and one hundred fifty-eight drones, one hundred seven of them jet-powered. One hundred thirty drones were downed, but strikes landed in twenty-three places.
+
+Into Saturday, a smaller raid: one hundred fifty-one drones, eighty-six of them jets. Preliminary figures say seventy-eight jets were downed, about ninety-one percent, the best rate we've tracked in a while, on a night with no missiles. Zelensky again asked for air defense, particularly Patriots. The roughly sixty allied-paid Patriot interceptors are still waiting on a US signature.
+
+Why it's hard. The stop rate swings with the size and mix of each raid, so a good night doesn't predict the next one, and missiles still need interceptors that are scarce.
+
+Medicine underground.
+
+This is the casualty-care story. At a briefing Thursday, Ukraine's Medical Forces said they will systematically build underground hospitals, and want protected medical sites to be a standard part of planning. Construction started about a year ago, with power, water and ventilation, but they gave no numbers or costs.
+
+They also shared hard numbers on evacuation robots. Based on a medical battalion's year of use, each ground robot saves about two wounded over its life. Few wounded die in transit, but that figure is classified. And no one tracks robot evacuations centrally across the ground forces, the unmanned systems forces and the medical forces. An amphibious evacuation robot has now carried its first soldiers across water, and drones have flown wounded out ten times.
+
+A Swedish newspaper's reporters near Dobropillia describe the same belt from the supply side: soldiers boxed in behind a twenty-kilometer drone zone, supply teams moving underground. One soldier who keeps the front supplied said he sometimes thinks he has the world's best job, and other times wonders what he's doing there.
+
+Why it's hard. Going underground means digging, power and air at every site, under fire. And without shared numbers, each brigade learns alone which robots and routes keep people alive.
+
+The research item: tourniquets and long waits.
+
+A study in B M J Military Health, the British Medical Journal’s military journal, published in June and new to us, looked at one hundred casualties who arrived with tourniquets at Burkina Faso's largest military hospital. About a third were wounded by explosions, including drones. The average time to reach the hospital was almost twelve hours. Of one hundred fourteen tourniquets, only about five percent were both needed and correctly placed. Of twenty-four amputations, about half were linked to tourniquets that weren't needed, and three deaths were blamed on tourniquet complications. A Special Forces medic writing about it argues every tourniquet should be checked, and moved or converted, at each stage of care.
+
+Why it's hard. High and tight saves lives under fire. But when drones stretch evacuation to many hours, that same tourniquet can cost a leg, and the person who has to reassess it is often not a medic.
+
+Quick hits.
+
+A tanker was hit by an unknown projectile outbound from the Strait of Hormuz near Khasab, Oman, on Friday; the crew is safe. Iran's strait authority, as reported by Iranian state media, says ships that call at Israeli ports from January first will be barred from Hormuz for two years.
+
+Ukraine says a new swarm system called Klyn, where one operator steers a group of drones, got through Russian jamming in its first combat use. No numbers or targets were given, and its own officers say scaling it into units is the hard part.
+
+And the drone-software company Auterion raised one hundred fifty million dollars, in a round led by Valor Equity Partners. It says its software ran on one hundred thousand drones shipped for combat this year, including more than fifty thousand strike drones to Ukraine. One autopilot across many makers' drones helps them work together, but one flaw can spread across a fleet.
+
+One thing to think about.
+
+Learning from losses. Every military says it learns from its dead and wounded. Today's news shows how hard that is.
+
+Who's stuck with it? Commanders and the officers who write after-action reviews, medical commands, and the Congress that's supposed to oversee them. The Port Shuaiba review ran nearly four hundred pages, and the number of wounded was blacked out. Ukraine's Medical Forces can't say across the force which robots and routes work, because three commands keep separate books. In Burkina Faso, it took a careful hospital study to show tourniquets were costing limbs.
+
+What's been tried? Formal investigations, trauma registries, Ukraine's combat management system that logs every drone strike, and studies like the one you just heard.
+
+Why is it still hard? The same chain of command that ran the defense often reviews it, and an honest finding can end careers. Classification protects real secrets, but it also hides lessons from the next unit sitting in the same kind of exposed port. Units in contact don't have time to log. And the enemy reads your lessons too, so there's a real tension between sharing fast and keeping quiet.
+
+The question: who in your chain would you trust to tell you, plainly, what went wrong, and how fast would that lesson reach the next unit?
+
+That's the brief. Drive safe.
