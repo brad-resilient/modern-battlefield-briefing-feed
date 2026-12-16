@@ -1,0 +1,75 @@
+Good morning Brad, this is your Modern Battlefield brief for Wednesday, December sixteenth.
+
+Here's the top line. In Colombia, drones dropped explosives on a police station during a town festival, injuring more than fifty people, most of them young civilians in the crowd. In Ukraine, ballistic missiles hit Kyiv on Tuesday night while the prisoner swap was under way, killing seven people, four of them at a bus stop. And the House failed for a second time to bring the defense bill to the floor, on the same day the Pentagon named counter-drone its biggest drone buying line.
+
+Colombia's festival attack.
+
+Between two and three in the morning on Tuesday, on the last night of the town fair in Inzá, in Colombia's Cauca region, drones dropped explosives near the police station that faces the main park. About two thousand people were at a concert there. The government says at least fifty-two were injured, and later reports say sixty-three, three of them seriously. Most were young civilians. The defense minister says the police station was the target. No group has claimed it, and a dissident faction of the old FARC guerrillas that operates in the area is the main suspect.
+
+This comes two days after the night ambush in Ábrego that killed six soldiers. A Colombian research group, the Ideas for Peace Foundation, counted three hundred fifty-three drone attacks from January to early November, about one every twenty hours. And about half of the explosive attacks in the first ten days of December used drones.
+
+Why it matters. Police stations and army posts in rural Colombia sit right in the middle of towns, with no radar, no gun, and no warning. And jamming, the tool most anti-drone systems rely on, does nothing against fiber-optic drones. The police are a fixed address, and the people standing around them take the blast.
+
+Kyiv and the night's raid.
+
+Explosions began in Kyiv at nine twenty-four on Tuesday night. The city's count is seven dead and twenty injured, including four children. Ukraine's human rights ombudsman says four of the dead were waiting at a bus stop. A strike on an infrastructure site cut heat in two districts. The Air Force says the missiles were Iskander ballistic missiles and S-four-hundred missiles fired from Russia's Bryansk and Rostov regions. This happened hours after the first stage of the prisoner exchange in Belarus, five hundred for five hundred, with a second stage set for today.
+
+Overnight, Russia launched a hundred forty drones, seventy-five of them jet-powered Shaheds. By eight in the morning, a hundred sixteen were down or jammed, including fifty-three of the jets. That's about seventy-one percent of the jets, down from eighty-three percent the night before, with hits at twenty locations. And this morning in Kharkiv, the mayor reported two missile strikes at eight thirty-one and another on the same area thirty minutes later. Seven people were injured.
+
+Zelensky asked again for "a sufficient number of anti-ballistic defenses."
+
+Why it matters. A ballistic missile gives a city a few minutes of warning at best, and only Patriot-class interceptors stop it. Ukraine gets those slowly, and the United States hasn't said anything new about the delays. People at a bus stop at nine at night had no shelter within reach. And in Kharkiv, a second strike on the same spot half an hour later comes just when people and crews are usually moving in to help.
+
+Interceptors on a long road.
+
+On Monday, NATO's buying agency ordered about two point four billion euros of an older-model Patriot interceptor for Germany, the Netherlands, Spain and Sweden. The missiles will come from a new production line in Germany, the first in Europe for this missile. Germany's share is about four hundred missiles, and a German defense outlet reports that deliveries are expected between twenty thirty and twenty thirty-three.
+
+Why it matters. This is how long it takes to grow the supply of interceptors: sign a contract today, build a factory, get missiles in four to seven years. Meanwhile Ukraine is waiting on about sixty Patriots its allies already paid for, and the Gulf bases draw from the same stocks.
+
+Gulf shipping.
+
+In the Gulf, a drone hit the tanker Pure Point on Tuesday while it waited at anchor off Basra in Iraq, causing minor damage to the bow. On Monday, an outbound gas carrier was hit by an unidentified projectile near Khasab in Oman, starting an engine room fire, and a bulk carrier was hit nearby. Crews were reported safe. I found no new reports of attacks on US forces in Kuwait in the last two days.
+
+Why it matters. Ships at anchor or in a narrow strait are big, slow and on known routes, and nobody has shown debris that proves who is firing. Escorts can cover convoys, but not every ship waiting off a port.
+
+A hack that reaches the warning tools.
+
+Dronetag, a company in Prague that makes the Remote ID modules drones use to broadcast who they are, says hackers broke in during November. They took device and owner records, some source code, the digital signing keys that vouch for its devices, and non-public documents, including invitations to military exercises and papers on purchases by state security forces. Dronetag says its customers include more than three hundred fifty public safety agencies and the armed forces of more than fifteen NATO countries. It replaced the keys and rebuilt its cloud system, but hasn't said how many owners or which countries were affected.
+
+Why it matters. Police and base defenders use Remote ID to tell a lawful drone from a threat. If the owner lists and the keys behind that system are in the wrong hands, that sorting becomes harder to trust, and the defenders are the last to know what leaked.
+
+Jammers and wires.
+
+From the practitioner side, a Marine Corps Substack argued on Tuesday that Marines should own the drone the way they learned to own the night, and backed the call for a wearable jammer on every soldier. The same day, a Ukrainian soldier posted video of a stretch of front covered in a thick web of spent fiber-optic cable from drones.
+
+Why it matters. A jammer on every chest helps against radio-controlled drones. A fiber-optic drone has no radio link to jam, and that's what fills that video. A soldier who counts on a jammer against a wired drone gets no warning at all.
+
+Repair crews on the road.
+
+In southern Ukraine on Tuesday, a Russian drone attacked a five-person repair crew from Ukrenergo, the national grid operator, on its way to fix a damaged power site. When the air raid alert came, they stopped and got out of the vehicle before the strike, and all five survived. Ukrenergo says Russia is deliberately targeting energy specialists.
+
+Why it matters. Repair crews have to drive to exactly the places that were just hit, in marked trucks, often on the same roads every time. Their protection on Tuesday was an alert and a quick exit. There's no escort or overhead cover for a line truck.
+
+Casualty care research.
+
+There's a study in the journal Critical Care, published in October and new to us, from Ukraine's forward surgical hospitals, the Role two and Role three facilities. The publisher's page still wouldn't load for me, so these numbers come from a summary by a Swedish prehospital care site. The study looked at four hundred six men whose hearts had stopped after combat injuries. Fifty-nine had a resuscitative thoracotomy, where the surgeon opens the chest to reach the heart directly. The rest got ordinary chest compressions. Overall survival was thirty-six percent with the thoracotomy and about twenty-eight percent without, a difference that wasn't statistically significant. But three-day survival was forty-eight percent against eight percent. And survival fell from about eighty-five percent to about three percent over the first sixty minutes as the time to treatment grew.
+
+Why it matters. This procedure works only within minutes, and only where there's a surgeon and blood. With Ukraine's gray zone now about twenty kilometers deep and evacuations taking hours, few soldiers whose hearts stop ever reach that table in time. And the forward hospitals themselves are being pushed back and underground.
+
+The defense bill fails again.
+
+On Tuesday, the House rejected the rule for the defense policy bill two hundred twelve to two hundred sixteen. Four Republicans voted no with every Democrat after the vote was held open for about forty-nine minutes. Democrats want limits on offensive operations against Iran, and the President has said he would veto a bill with them. Speaker Mike Johnson said it's "very possible" the bill fails for the first time in sixty-five years. The House is in only through Thursday, the current authorization runs out December thirty-first, and Senator Jack Reed says the Senate would take it up in January if needed.
+
+That same day, Defense Secretary Hegseth named eight drone buying lines, and counter-drone was the largest at four point nine billion dollars. But the new Autonomous Warfare Command meant to run those buys only exists if this bill passes, and the department is on a stopgap budget until mid-March.
+
+Why it matters. Counter-drone is now the biggest line on paper, but the command to run it and the five-year interceptor contracts meant to steady supply are both stuck. The troops under drone raids keep using interceptors bought one year at a time.
+
+One thing to think about.
+
+Today's thought is the small outpost with no air defense. Picture the police station in Inzá, or the army section in Ábrego: a handful of people, a building everyone in town knows, and a fence. Who's stuck with this? Colombian police commanders and army section leaders, and town mayors whose festivals now happen in front of a target.
+
+What have they tried? Colombia announced a one point six billion dollar national anti-drone shield in January, and the president says it produced nothing. The defense minister is drafting a funding plan for homegrown systems, with no amount or date. Where posts have anything, it's usually jamming.
+
+Why is it still hard? First, numbers. There are hundreds of these posts, and putting a radar, a gun and a trained crew at each one costs far more than anything funded so far, while the attacker's drone is cheap and comes about once every twenty hours somewhere. Second, physics: a small grenade drone at night is hard to see or hear until it's overhead, and the fiber-optic kind ignores jammers. Third, the posts sit among civilians, so shooting at a drone over a crowded park carries its own risk. And fourth, the drone is often just the opening move, with gunmen waiting to follow up, as in Ábrego. The answer that's cheap enough to put everywhere doesn't exist yet, and the posts can't move.
+
+That's your brief for today. Stay safe out there.
