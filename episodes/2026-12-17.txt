@@ -1,0 +1,69 @@
+Good morning Brad, this is your Modern Battlefield brief for Thursday, December seventeenth.
+
+Here's the top line. The House failed for a third time to pass the defense policy bill, and it now looks set to slide into the new Congress in January. At sea, a tanker was sunk off Djibouti with four crew missing, and drones hit two more tankers off Iraq. And in Ukraine, Russia hit a locomotive and three commuter trains in one night; the crews were warned and most got out, but an assistant driver who stayed in the cab was killed.
+
+The defense bill, third try.
+
+On Wednesday night, House leaders brought the defense policy bill up under a fast-track procedure that needed a two-thirds vote. It failed, two hundred five to two hundred sixteen. Republicans voted two hundred to fifteen for it, and Democrats voted two hundred ten to four against, mostly because the bill has no limits on the Iran war. That's after two failed procedural votes, on December tenth and on Tuesday.
+
+Speaker Mike Johnson told members they're on seventy-two hours' notice to come back before January third if needed. In the Senate, Senator Patty Murray says talks on an Iran war spending package with limits are over, Senator Jack Reed wants the Senate to take up its own version as soon as possible, and Majority Leader John Thune says it would take significant changes. A construction trade outlet counts about twenty-eight billion dollars in military construction now in limbo, though projects already approved and funded keep going.
+
+Why it matters. This bill carries the buying and budget powers for the new Autonomous Warfare Command and the authority for five-year contracts on counter-drone interceptors. Multiyear contracts are how factories decide to add production lines. Air defense crews in Kuwait, Iraq and Ukraine keep using interceptors bought a year at a time, and that decision now slips into next year.
+
+Ships under fire, from Basra to Djibouti.
+
+On Wednesday afternoon, an unidentified projectile hit a tanker about thirty-three nautical miles northeast of Djibouti, in the Gulf of Aden, and the ship sank. A maritime security firm named it as the Lilac. A sailing yacht that saw the attack picked up nineteen of the twenty-three crew. Four are missing, and Djibouti's coast guard is searching. The Houthis have attacked ships in that area before, but their involvement isn't confirmed.
+
+The same day, a projectile hit a tanker off Saudi Arabia and started an engine room fire. Iraqi officials said drones hit two foreign tankers just west of Basra port, a day after the Pure Point was hit there. And ships at the Fujairah anchorage in the Emirates found projectile debris on their decks. Meanwhile, a senior Iranian army official said Iran could strike American ships pre-emptively if the US keeps blockading Iranian ports.
+
+Why it matters. The people at risk are merchant crews on slow ships, many of them waiting at anchor where everyone can see them. On Wednesday, survival came down to a yacht that happened to be nearby. Escorts cover convoys through the strait, not every anchorage from Basra to Djibouti, and with nobody claiming these attacks, it's hard even to know which threat to defend against.
+
+Colombia, two days on.
+
+The count from the drone attack on the Inzá police station during the town festival has risen to sixty-nine injured. The town hospital took sixty-three of them, and six went to a hospital in the next town. Authorities blame a front of the dissident faction of the old FARC guerrillas led by a commander known as Iván Mordisco. No group has claimed it. For the ambush in Ábrego that killed six soldiers, early investigation points to a front of the National Liberation Army, the ELN guerrillas, again with no claim. The president and defense minister have ordered a joint operation to find those responsible.
+
+The government's anti-drone plan, presented to Congress in late November after the defense minister scrapped the previous government's program, which he said produced "zero viable solutions," calls for buying detection and jamming gear, building an Army-designed system at up to forty units a week, and drafting a national funding plan. No delivery dates have been given.
+
+Why it matters. One small-town hospital took sixty-three casualties in a single night. The plan leans on jamming, which does nothing to fiber-optic drones, and on homemade systems that don't exist yet, while police posts sit among crowds in hundreds of towns.
+
+Drones that choose for themselves.
+
+Two reports on where Russia's jet drones are heading. The War Zone reports a heavier jet drone nicknamed Pelargonia, with a reported warhead of about two hundred kilograms, more than twice the standard model, apparently tested on a bridge near Kherson. That comes from a Russian Telegram channel and isn't confirmed. And Reuters reported last week that some Russian jet drones now carry a camera seeker that, when navigation and radio links are jammed, compares what it sees to stored satellite pictures and picks a target on its own. Analyst Rob Lee says it often produces a substantial number of false positives, and a Ukrainian official put it plainly: from above, a shopping center and a factory can look very similar.
+
+Why it matters. Jamming used to send a drone off course. Now a jammed drone may pick its own target, and sometimes the wrong building. Defenders lose one of their cheapest tools, and the people near a look-alike building pay for the mistakes.
+
+Ukraine's night, and the interceptor gap.
+
+Overnight into this morning, Russia launched a hundred fifty-two drones, ninety of them jet-powered Shaheds. By eight thirty, a hundred five were down or jammed, including sixty-seven of the jets. That's about seventy-four percent, up a bit from seventy-one percent the night before, with hits at nineteen locations.
+
+Some follow-ups. Kyiv's toll from Tuesday night's ballistic missile strike stayed at seven. In Kharkiv, the two waves of missiles half an hour apart on Wednesday morning killed one man and injured eight; rescuers pulled a woman out alive, and three people were possibly still under the rubble. The second stage of the prisoner exchange happened Wednesday, five hundred two for five hundred two, with about seven hundred each more planned before the new year. And Zelensky told Reuters that deliveries of anti-ballistic interceptors, already paid for by European partners, have been delayed since September. He called it "an unfair game." The US offered more missiles for the NASAMS air defense system instead, which can stop cruise missiles but not ballistic ones.
+
+Why it matters. One jet drone in four still gets through most nights, and the only defense against ballistic missiles is the interceptor that isn't arriving. The substitute on offer works against a different threat.
+
+Port Shuaiba and Langley.
+
+The Senate Armed Services Committee says it won't vote this year on Lieutenant General Patrick Frank, the nominee to lead Northern Command, who was grilled over the Army's review of the March drone strike at Kuwait's Port Shuaiba that killed six soldiers. Senators wanted to know why the wounded count was blacked out and why a colonel, not a general, ran the review.
+
+And newly published police and Coast Guard logs from the twenty twenty-three drone incursions over Langley Air Force Base in Virginia show a Coast Guard entry calling the base's counter-drone system "not adequate to counter the current threat." The Air Force asked to borrow Coast Guard gear and was turned down, because approval had to come from a cabinet secretary and could take weeks.
+
+Why it matters. At Port Shuaiba there was no radar warning and no alarm, and units at similar ports can't learn from a report they can't read. At Langley, better gear was nearby, but the authority to use it sat in Washington.
+
+Casualty care research.
+
+Two peer-reviewed reviews. The first, in the Journal of Trauma and Acute Care Surgery, looks at tourniquets left on for hours. In large military operations with long evacuations, about three in four tourniquets were later judged unnecessary. Limb risk is generally low under two hours and high after six, and muscle may start dying around three hours. The authors cite reports from both sides in Ukraine of more kidney failure needing dialysis after long tourniquet times. They describe converting a tourniquet: a slow release over a minute or two, then direct pressure, while watching for rebleeding.
+
+The second, a scoping review in a Scandinavian trauma journal, looked at using drones to triage casualties remotely. Of twenty studies, only two involved a battlefield, none was tested in a real emergency, and in the one head-to-head trial, drone triage was about three and a half minutes slower than doing it by hand.
+
+Why it matters. Ukrainian medics often hold casualties for many hours because drones close the roads, so a tourniquet put on in the first minute becomes a threat to the limb and kidneys by hour six. Converting it takes training and time, often at a position where the medic is alone. And triage from a distance, which units badly need when they can't reach the wounded, hasn't been proven anywhere it counts.
+
+One thing to think about.
+
+Today's thought is about people who have to travel fixed routes: train crews, power line repair crews, bus drivers, and sailors on ships waiting at anchor.
+
+Who's stuck with it. In Ukraine, it's the railway, the power company's repair crews and city transit. In the Gulf, it's merchant crews off Basra, Fujairah and now Djibouti. Their routes are known, their schedules are often public, and their vehicles are big and can't hide.
+
+What's been tried. Ukraine's railway warns crews when a drone is near and tells them to get out of the cab, and on Tuesday night that worked for most of them, but not for one man. The power company's crew survived earlier this week by stopping and leaving their truck when the alert sounded. At sea, the US escorts convoys through the strait.
+
+Why it's still hard. Every warning that empties a cab stops a train, and a railway that stops for every drone stops running. Jet drones cut the warning time, and camera-guided drones don't need a radio link that can be jammed. A locomotive can't take a different road, and a tanker waiting to load can't leave the anchorage. Escorts and air defense can cover a convoy or a city, but not every mile of track and every ship at anchor. So the protection that's left is a few minutes of warning and a crew willing to run, and both are getting thinner.
+
+That's your brief for Thursday. Stay safe out there.
