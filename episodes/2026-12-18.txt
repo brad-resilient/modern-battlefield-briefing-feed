@@ -1,0 +1,73 @@
+Good morning Brad, this is your Modern Battlefield brief for Friday, December eighteenth.
+
+Here's the top line. Iran is blamed for hitting at least eight oil tankers in twenty-four hours, the most in a single day of the war, and ten sailors are now missing from two ships. The defense policy bill now sits with the Senate, with no vote scheduled as Congress leaves for the holidays, and its authorization runs out on December thirty-first. And the Air Force says it will train counter-drone crews at fifty-two bases, but so far it has reached seven, and the people doing the job are borrowed from other careers.
+
+Ships under fire, and sailors missing.
+
+Reuters, citing maritime security sources, says Iran hit at least eight oil tankers over twenty-four hours, a record for this war, going after Gulf oil on the Omani side of the Strait of Hormuz in response to the American blockade of Iranian ports. At the Fujairah anchorage in the Emirates, four drones hit one tanker, starting a fire and injuring a sailor, and two more tankers there were damaged. Near Basra, two tankers were hit and both crews got off safely. And off Saudi Arabia, the tanker Mulberry, carrying about two million barrels and reportedly sailing with its tracking transponder switched off, was hit and caught fire in the engine room. Three of its crew are missing.
+
+Off Djibouti, the tanker Lilac, which sank on Wednesday, turns out to have carried twenty-three crew and three security guards. A passing yacht picked up nineteen, so Djibouti now counts seven missing, not four. Djibouti's navy and coast guard, helped by French forces, are searching with a frigate and two patrol boats. A maritime security firm calls the Houthis the likely attackers, but nobody has claimed it. Early Thursday another tanker was hit trying to cross Hormuz, and Iran's Revolutionary Guard claims four tankers hit mines. That claim isn't verified.
+
+Why it matters. The people at risk are merchant crews, many of them waiting at anchor or sailing with their transponders off so they're harder to target. But a ship that's hard to find for an attacker is also hard to find for a rescuer. For the Lilac's crew, what stood between them and being lost was a yacht that happened to be close, a small coast guard, and a foreign navy that happened to be based nearby.
+
+The defense bill moves to the Senate.
+
+After the House failed three times to pass the defense policy bill, the chairman of the Senate Armed Services Committee, Senator Roger Wicker, says he'll ask the majority leader to bring it to the floor. The top Democrat on the committee, Senator Jack Reed, says it could come up "hopefully soon," and when asked whether Democrats would vote for it, he said, "I think so." But Senators Tammy Duckworth and Tim Kaine say they'll oppose it without limits on Iran war funding, and President Trump has said he could veto a bill with those limits. Representative Adam Smith is pushing a "skinny" bill that just covers pay, construction and the basic authorities. Wicker rejects that idea.
+
+As of Thursday evening, no vote was scheduled, the holiday recess began today, and House members are on seventy-two hours' notice to come back before January third. The authorization lapses December thirty-first. Bonuses and special pays need it to be paid out, and the Pentagon hasn't said which ones would stop.
+
+Why it matters. Still waiting are the five-year contracts for counter-drone interceptors and the new drone command's buying powers. So is the answer on whether troops who count on special and hazard pay keep getting it in January.
+
+Base defense, borrowed crews.
+
+The Air Force says a training team will visit fifty-two bases over three years. Each base gets a two-week course and an operations center to direct a counter-drone crew of seventeen to twenty-six airmen. In three months it has reached seven bases. The dedicated career field is about two years away, so the crews come from air battle managers, air traffic controllers, sensor operators and security forces. The requirements for the weapon system are still being written. An analyst at the Mitchell Institute pointed out that bases run different radars that are hard to combine, that the authority to engage varies from base to base, and said, "I just find it fortunate that we haven't had an attack yet."
+
+Separately, Lieutenant General Patrick Frank, the stalled nominee for Northern Command, wrote that small drones are an acute threat to American installations, and said he'd order a ninety-day review of counter-drone defenses if confirmed.
+
+Why it matters. The airmen guarding these bases are borrowed from other jobs, trained for two weeks, using equipment that differs at every base, under rules that may not let them act until a drone crosses the fence. At this pace, most bases wait years.
+
+Colombia, again.
+
+On Thursday afternoon, a drone dropped an explosive on the police station in Mercaderes, in Cauca province, followed by rifle fire and a second drone blast. Police shot at the drones, shops closed, and the town hospital's windows were blown out. No injuries were confirmed. Someone had thrown an explosive at the same station three days earlier.
+
+The Colombian news site La Silla Vacía adds context. About forty percent of the country's three hundred seventy-five military bases and units have no counter-drone system at all. An outside analyst says Colombia has spent about one hundred million dollars, all on jammers and other soft-kill gear, and that there isn't a single weapon in the country that physically destroys a drone.
+
+Why it matters. Small-town police keep getting hit in the middle of their own communities, and jamming does nothing against fiber-optic or pre-programmed drones. With four bases in ten uncovered, a post's defense is often a rifle and the station walls.
+
+Ukraine's night, and what's coming.
+
+Overnight into this morning, Russia launched a hundred ninety-two attack drones, a hundred thirty-one of them jet-powered Shaheds. By seven thirty, a hundred fifty-three were down or jammed, including ninety-nine jets. That's about seventy-six percent of the jets, up from seventy-four the night before, with hits at nineteen locations. Last week, the deputy head of Ukraine's military intelligence said Russia plans to raise its jet drone launches to at least two hundred a day.
+
+Why it matters. Air defense crews are holding at about three jets in four, but the forecast is half again as many every night, and each added jet needs a fast interceptor or a gun crew in the right place.
+
+Drones that don't need a link.
+
+The Kyiv Independent profiles a system called Pasika, the Ukrainian word for an apiary, used by the one hundred eighth assault battalion. One pilot runs three to five heavy drones at once. Instead of a radio link from a ground station, the drones navigate by beacons hidden near the front, switched on only during missions. The pilot tells one drone where to go, moves to the next, and the first keeps flying with no connection, even under jamming. The unit says its supply flights doubled. A separate swarm system, called Klyn, saw its first combat use last week. And the practitioners are frank about why: their sector doubled in size and they got no more drone crews.
+
+Why it matters. Drones that don't need a live link are much harder to jam, for both sides. For defenders, jamming ends fewer threats every month.
+
+Research: hearing drones.
+
+A peer-reviewed paper in the journal Sensors tested a neural network that listens through six microphones to detect drones and point to them. In simulation it caught every drone with no false alarms. On real recordings of flights it hadn't trained on, its direction was off by about twenty-nine degrees.
+
+Why it matters. Microphones are cheap and silent, which is why units want them against fiber-optic drones that radio detectors can't hear. But twenty-nine degrees is a wide wedge of sky for a gunner, and that was before wind, engines and artillery.
+
+Casualty care.
+
+On Thursday afternoon in Zaporizhzhia, a Russian drone hit emergency crews as they arrived at the site of an earlier strike. Five rescuers were hospitalized. In Kharkiv, rescuers pulled a man out alive from about five meters under a destroyed warehouse after twenty-one hours.
+
+And a peer-reviewed study in the World Journal of Surgery, published this week, interviewed thirteen Ukrainian surgeons who rebuild faces and limbs and treat burns. Twelve described fragmented evacuation, eleven the complexity of the wounds, nine training gaps and heavy workloads, and eight drug-resistant infections. It's a small sample, and the interviews are almost three years old.
+
+Why it matters. Rescuers must go to the exact spot the enemy just hit, and a buried survivor can live for a day, so crews stay for hours while drones can come back. And the surgeons at the end of the chain get patients late, often without the record of what was done on the way.
+
+One thing to think about.
+
+Today's thought is about rescuing people after an attack, especially crews at sea.
+
+Who's stuck with it. Merchant sailors on tankers in the Gulf and the Gulf of Aden, the small coast guards of countries like Djibouti, navies that are busy escorting convoys, and civil rescue services in Ukraine. Ten sailors are missing from two ships this week.
+
+What's been tried. Shipping is warned through a reporting center that tells captains where attacks happen. Navies escort convoys through the strait. Some ships turn off their transponders so they're harder to target. And sometimes rescue comes from whoever is nearby, like the yacht that pulled nineteen people out of the water off Djibouti.
+
+Why it's still hard. Nobody claims these attacks, so it's hard to know whether rescuers will be shot at too. The search area is huge, and a ship that switched off its transponder to stay alive is also harder to find when it burns. Navies are tied to escort duty, and a small coast guard has a handful of boats. And as Zaporizhzhia showed again yesterday, anyone who goes to the place that was just hit can be hit too. So the first hour, when a sailor in the water can still be saved, depends largely on luck.
+
+That's your brief for Friday. Stay safe out there.
