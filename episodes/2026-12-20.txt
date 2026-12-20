@@ -1,0 +1,77 @@
+Good morning Brad, this is your Modern Battlefield brief for Sunday, December twentieth.
+
+Here's the top line. Iran's Revolutionary Guard says four more tankers caught fire around the Strait of Hormuz, and Yemen's Houthis declared every Saudi port on the Red Sea a target and told workers to leave. Ukraine stopped about eighty-eight percent of jet drones in a night of more than three hundred drones, but its National Guard commander says his crews can't aim fast enough and only automation will close the gap. And the Senate worked through the weekend without voting on the defense bill, so hostile-area pay and bonuses are still set to lapse on New Year's Eve.
+
+Two seas, one threat.
+
+On Saturday, Iran's Revolutionary Guard Navy said two tankers hit mines in and near the strait and were abandoned while burning, and two more exploded while transferring crude from ship to ship. It named no ships, no flags and no crews, and said the ships were on unauthorized routes. The British maritime agency that tracks these attacks had logged nothing for Saturday by evening. An Agence France-Presse review of about two hundred shipping attacks found none described as a mine strike, and US Central Command has rejected Iran's earlier mine claims.
+
+On the other side of Arabia, after the Saudi-led coalition struck the Houthi-held oil port of Ras Isa, the Houthis declared Jeddah and all Saudi Red Sea ports targets and told workers and shipping companies to get out. Saudi Arabia confirmed one projectile set a transformer on fire at a power station near Jazan, and said it shot down a cruise missile and a drone headed toward Riyadh.
+
+Why it matters. Crews and dock workers on two seas now face an attacker who announces targets in advance, while the strikes themselves often can't be confirmed. A ship's master can't tell a mine from a drone from an engine fire, and port workers are being told to leave by the side that is threatening them.
+
+Jet drones and the milliseconds problem.
+
+Overnight into Sunday, Russia launched three hundred eleven drones, one hundred twenty-five of them jet-powered Shaheds. By seven thirty in the morning, two hundred thirty were down or jammed, including one hundred ten jets. That's about eighty-eight percent, the best jet rate this week, up from seventy-nine the night before. Still, one jet in eight got through, on a night with twice as many drones.
+
+On Thursday, the commander of Ukraine's National Guard, Oleksandr Pivnenko, said the hardest part is speed. His crews struggle to aim interceptors in time. "We are talking about milliseconds," he said. "Either we hit the target or we miss." Shoulder-fired missiles work but are scarce and expensive. He wants automated, A I assisted interception, and said results so far are good but not as good as hoped.
+
+Why it matters. When the target closes faster than a person can react, the answer is to let software aim. That buys speed, but it adds a machine that can be wrong, and the crew still owns the shot.
+
+A microwave weapon at a home base.
+
+The War Zone reports that Epirus expects to put its Leonidas high-power microwave weapon at a US base this month, possibly by Christmas, as part of the Pentagon's counter-drone task force pilot. The company won't name the base; the outlet thinks it's Naval Base Kitsap in Washington State. Army National Guard troops will run it, trained and shadowed by company engineers, for about six months. The company says it knocked down twenty-nine drones in eight test scenarios in October. But published specs give it about one kilometer of reach, several are needed to cover a whole site, and its own output can jam or knock out the system itself and nearby vehicles.
+
+Why it matters. Guard troops will run a new kind of weapon after short training, with a short reach and a beam that can hurt their own electronics. Earlier deployments were evaluations. This is the first time one is meant to defend a base at home.
+
+Seeing drones, but not stopping them.
+
+The text of the Federal Communications Commission's drone order, number twenty-six dash eighty-one, is now out. It lets ground radars in a band around twenty-four gigahertz detect drones, with ten-year licenses tied to a fixed site. Trailers can set up within five kilometers of a coordinated spot, but radars on aircraft or moving vehicles aren't covered, and an operator must shut down on notice of interference. And it covers detection only. The power to stop a drone stays with separate federal authorities.
+
+Why it matters. Police and site security can now license a radar to see a drone over a port or a prison, but seeing it gives them no right to stop it. Warning and defense stay split across agencies, at the moment speed matters most.
+
+Colombia's police stations.
+
+On Saturday, drones dropped explosives on the police station in Arenal del Sur, in Bolívar department, wounding one officer. It's the fifth such attack on that town this year. One in late November killed a police sub-intendant, and in early December officers answered a drone attack with rifle fire. The mayor says residents are leaving. In Cauca, where officials count an attack about every fourteen hours, the governor asked for six thousand more police and soldiers and for anti-drone systems, and authorities called their capacity insufficient. The Army counts six hundred thirty-six drone incidents since twenty twenty-four, with seventeen soldiers killed and one hundred fifty-five wounded.
+
+Why it matters. The same small stations get hit again and again, and the officers' best answer is still a rifle pointed at the sky. The requests travel up the chain faster than the equipment comes down.
+
+Prva Iskra.
+
+The New York Times reports that US intelligence has linked the December twelfth explosions at Serbia's Prva Iskra explosives plant to Russia's military intelligence service. The sources are anonymous and no evidence was described; Russia calls it vile insinuation, and Serbia has named no cause. The toll is now at least sixteen dead and more than seventeen hundred injured. A union representative told Reuters the plant held four hundred eighty tonnes more explosives than allowed, though he doubted that caused the first blast. European investigators arrive Monday.
+
+Why it matters. If it was sabotage, explosives plants across Europe face a threat their safety rules were never written for. If the plant was overstocked, the town next door paid for it. Guards and neighbors won't know which risk they live with until investigators say.
+
+Off the line, and out of the cold.
+
+Ukraine's hundredth Mechanized Brigade says it brought two infantrymen out of their positions in Donetsk on December sixteenth, in what it called a multi-stage operation. Vasyl Storozhuk had been at the front for four hundred fifty-six days, and Arkadii Kyrpotenko for four hundred thirty-four. Both will get treatment and rehabilitation before going home.
+
+Separately, soldiers of the four hundred seventy-fifth Assault Regiment used a heavy drone called StarGate to fly out an infantryman with frostbite so severe he couldn't move, at minus ten Celsius. A ground robot couldn't reach him through snowdrifts, minefields, shelling and enemy drones. The maker says it's the drone's tenth evacuation.
+
+Why it matters. When every road is watched, getting people out, wounded or just worn down, is as dangerous as going in. Winter adds cold injury and stalls the ground robots, and each air lift is a ride with no medic aboard.
+
+Research: warning signs before deployment.
+
+A study in B M J Military Health, published online December eleventh, looked at one hundred twelve thousand Army soldiers and asked what answers on pre-deployment health surveys were linked to suicidal thoughts or attempts during deployment or in the year after. Enlisted rank carried nearly three times the odds. Feeling detached, smoking, avoiding situations and nightmares also raised the odds. The authors are clear that these are associations, not a tested screening tool.
+
+Why it matters. Clinics have warning signs on paper before troops ever leave, but no proven way yet to turn them into the right follow-up at the right time. If this touches you or someone you know, the Veterans Crisis Line is nine eight eight, then press one.
+
+Pay on the line.
+
+The Senate cancelled its holiday break and worked the weekend, but as of Saturday the defense bill still had no vote. Senator Tim Kaine described a path: bring up a simpler version, with a vote first on Senator Tammy Duckworth's amendment limiting the Iran war. He said it isn't in the queue yet. Majority Leader John Thune called deal talk hypothetical. The House returns Monday. If no bill is law by December thirty-first, the authority for hostile-area pay and enlistment bonuses lapses.
+
+Quick follow-ups.
+
+Ukraine's security service named a suspect in the Kyiv car bomb that killed a general: a sixty-six-year-old Russian it says fled to Belarus before the blast, after the officers were lured into the car with a fake forum invitation. No new word on the ten sailors missing from the Lilac and the Mulberry. And Russia's announced holiday pauses still start December twenty-fourth.
+
+One thing to think about.
+
+Today's thought is about coming home after months under fire.
+
+Who's stuck with it. Soldiers like the two Ukrainians who just came out after more than fourteen months. American air defenders back from the Gulf after months of daily attacks. Their families, and the clinics that see them after. And the units that can't send anyone home because nobody can safely come forward to replace them.
+
+What's been tried. Ukraine sends people to treatment and rehabilitation before they go home. The US runs health surveys before and after deployment, and a follow-up check months later. Researchers keep looking for answers that predict who is most at risk, and some argue for adding questions about moral injury, the weight of what a person did or saw.
+
+Why it's still hard. On a battlefield watched by drones, rotation is itself dangerous, so stints stretch past a year. The riskiest weeks can come before the first scheduled check. The strongest warning signs, like detachment and nightmares, are the ones people learn to hide, and "I'm fine" is the easiest answer on any form. And a study that finds a pattern across a hundred thousand soldiers still can't tell a clinic which one person needs a call this week.
+
+That's your brief for Sunday. This week's synthesis is in the weekly file. Stay safe out there.
