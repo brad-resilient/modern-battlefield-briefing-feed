@@ -1,0 +1,69 @@
+Good morning Brad, this is your Modern Battlefield brief for Monday, December twenty-first.
+
+Here's the top line. The defense policy bill died in the Senate early Sunday, four votes short, so hostile-fire pay and more than thirty bonuses and special pays lapse on New Year's Eve unless Congress passes a separate fix. Drones hit three merchant ships off Romania, the captain of one tanker was found dead, and a drone exploded in the water beside a Romanian rescue ship. And in the Gulf, a Houthi drone hit a gas facility in Jeddah while two more ships were struck in the Strait of Hormuz.
+
+The defense bill fails.
+
+Early Sunday, the Senate voted fifty-six to forty-two to move the defense authorization bill forward. It needed sixty. The fight was over limits on the war with Iran, traded against money to restock missiles and air defenses, and the talks stalled. Then senators left town.
+
+Here's what that means for troops. More than thirty kinds of special pay and bonuses expire December thirty-first, including hostile-fire and hardship pay for deployed troops and reenlistment bonuses that run from two thousand to eighty-one thousand dollars in the Army. The Pentagon won't say what happens in a lapse. The last time this came up, in two thousand seven, the Army told recruits their bonus depended on Congress restoring the authority later, while their service obligation stayed binding. Representative Adam Smith, who takes over the House Armed Services Committee in January, plans a stripped-down bill for pay and other expiring authorities.
+
+One more thing died with it. The bill would have written into law that autonomous weapons need "appropriate levels of human judgment," with named commanders responsible and a way to override the machine. That goes back to the start too.
+
+Why it matters. Troops under drone and missile fire in the Gulf start January not knowing if their hostile-fire pay continues, and recruiters can't promise what the law no longer allows. The fix now waits on a new Congress.
+
+Drones off Romania.
+
+On Friday, drones hit three merchant ships near the Sulina Canal, which has become Ukraine's main export route. The tanker Oris Sofi, sailing empty, took a hit on the bridge and burned. Thirteen of fourteen crew were rescued. Its Turkish captain, Koray Ozturk, forty-two years old, was later found dead. Rescuers lost radio contact for a time with the sixteen crew of a second ship and fought its fire in the dark during air alerts. And while a Romanian rescue vessel worked the scene, a drone fell into the sea beside it and exploded. On Saturday, a Romanian F-16 shot down a drone over the Black Sea. Romania's president called the attacks undoubtedly Russian and asked for a meeting of NATO's top council. About eighteen merchant ships have been hit off Romania and Bulgaria since October.
+
+Why it matters. Merchant crews, and the rescuers who go to them, are taking drone attacks inside a NATO member's waters. A fighter can down one drone after the fact. Nobody has a way to cover every ship in a busy approach channel.
+
+The Gulf and the Red Sea.
+
+The Saudi-led coalition says a Houthi drone hit a liquefied gas company in Jeddah on Sunday, hours after the Houthis named every Saudi Red Sea port a target. No damage figures yet. In Hormuz, the British maritime agency logged two separate strikes by unknown projectiles: a bulk carrier set on fire, and a tanker hit on the bow, with the fire put out and no one hurt. Off Basra, a drone damaged a tanker's funnel, and Iraq halted oil loading to clear the area. Iran's Revolutionary Guard again claimed two unnamed tankers hit mines. As before, no one has confirmed it.
+
+Why it matters. Gas plant workers and crews waiting at anchor are inside the target circle, and real attacks and claimed ones keep arriving together. Ship masters and port managers have to decide whether to stop work on reports they can't check.
+
+Ukraine's night.
+
+Overnight into Monday, Russia launched a hundred twenty-six drones, and nearly ninety percent were jet-powered. Ukraine stopped eighty-eight of a hundred thirteen jets, about seventy-eight percent, down from eighty-eight percent the night before, with hits at ten locations. On Sunday, President Zelensky said American approval of ballistic missile defense packages is taking "far too long," after a week he put at about twenty-two hundred drones, more than a thousand glide bombs and twenty-five missiles. Fewer drones came last night, but a larger share were the fast ones. And ballistic missiles are the threat only scarce interceptors can stop.
+
+Defending places without specialists.
+
+The Army named fifteen finalists in a contest for a counter-drone kit that can be flown in to protect remote airfields, some right next to working civilian airports. The finalists go to a soldier-led exercise in Morocco in February. The rules say a lot. The kit must handle drones with GPS jammed or spoofed, work over thin bandwidth, ship with jammers turned off by default, and be run by the site's own guard force after initial training, with no dedicated counter-drone operators. Separately, the Army changed an eighteen million dollar order with Epirus so part of its microwave weapon buy will travel with troops on trucks. The company still expects its first home-base system, run by National Guard troops, to be active by Christmas. That's not yet confirmed.
+
+And a training gap from the Oregon National Guard. Instructors fly small drones as the enemy, but soldiers firing blanks never knew if they would have hit. Georgia Tech students built a rifle sensor that scores each shot and lights the drone red on a hit. One instructor's math: a drone a hundred meters out reaches fifty meters in about three seconds.
+
+Why it matters. The Army is saying out loud that small sites won't get specialist crews, so guards with other jobs must run this near civilian neighbors. And most soldiers asked to shoot down drones as a last resort have never had honest feedback on whether they can.
+
+Colombia.
+
+On Saturday night, fourteen drone explosions hit a rural district of Tibú in the Catatumbo region. Reports range from no injuries to several wounded. A day earlier, a drone attack in El Tarra hurt three people, two of them children. The president ordered faster deployments, and on Friday he asked Ukraine's president for help building a national anti-drone shield. No system, contract or date has been named. Cauca's governor is still waiting on his request for six thousand more troops and anti-drone systems.
+
+Kramatorsk.
+
+The Associated Press reports drones now strike anything that moves up to thirty kilometers on both sides of Kramatorsk, where about thirteen thousand of a hundred fifty thousand residents remain. Fiber-optic drones, which can't be jammed, wait by the roadside for hours. The military says it will soon be too dangerous to drive in, and soldiers will walk.
+
+Australia's ABC tells what that looks like for rescuers. A fiber-optic drone hit a marked evacuation van from the aid group Proliska as it slowed near a bridge. The coordinator, who says he has survived twelve earlier attacks, pulled out three evacuees, put two tourniquets on the wounded driver, and flagged down a passing car that got him to surgery. Proliska says it has been attacked more than a hundred twenty times since twenty twenty-two and has lost two armored vehicles. It has now stopped work in Kramatorsk.
+
+Why it matters. The people who move the elderly and wounded out are hunted the same way soldiers are, and a logo or armor no longer protects them. When the drone waits where vehicles must slow down, the only safe choice is not going. And somebody still has to go.
+
+Casualty care research.
+
+The Journal of Special Operations Medicine has posted the updated Tactical Combat Casualty Care guidance for moderate and severe traumatic brain injury, ahead of print. A working group answered nine questions, from oxygen targets to when to evacuate to a neurosurgeon. The headline changes: plasma replaces saltwater fluids for resuscitation, oxygen saturation at ninety-two percent or higher, systolic blood pressure above one hundred, neurologic checks every five to ten minutes, and evacuation as fast as possible, since outcomes are better with surgery within about five hours.
+
+Now set that beside the ground. Drones cause head injuries in large numbers. Evacuation in drone-watched zones is measured in half-days: about twelve hours to hospital in a Sahel study we covered earlier this month, and fourteen and a half hours to surgery for Russian wounded in an analysis by the research group C N A. The gap between the guideline and the battlefield is where brain-injured soldiers will be lost.
+
+A related letter in Military Medicine, from authors at the Uniformed Services University and a Texas research institute that studies autonomous evacuation, makes a sharp point. A study of drone injuries among American troops left out four hundred seventeen wounded from the Iran war because the data wasn't usable. So American planners lean on Ukrainian registries from a different army. Without its own numbers, the military can't size how many medics, scanners or surgeons the next fight needs.
+
+One thing to think about.
+
+Today's thought is about protecting senior leaders and staff in rear areas.
+
+Who's stuck with it. Generals and staff officers who work far from the front, their drivers and security details, and the counterintelligence teams that are supposed to see the threat first. On December eleventh, a car bomb in central Kyiv killed a Ukrainian brigadier general and three others. Ukraine's security service says Russian operatives lured the officers with a forged invitation to a fake international forum, and the suspect left the country before the blast. Russian generals have been killed by bombs in Moscow too.
+
+What's been tried. Armored cars, varied routes, guards, and counterintelligence that tracks agents and recruits. Some armies keep their headquarters underground or spread out, and keep commanders' locations quiet.
+
+Why it's still hard. Rear areas are where people live normal lives, and normal life runs on invitations, phones, parked cars and routines. A protective detail can cover a few top commanders, but not thousands of staff officers who matter just as much. The attacker needs only one routine to learn and one invitation to be believed, and can hire a stranger who never knows what they're carrying. The defender has to be right every day, in places that are supposed to be safe.
+
+That's your brief for Monday. Stay safe out there.
