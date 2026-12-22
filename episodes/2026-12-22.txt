@@ -1,0 +1,71 @@
+Good morning Brad, this is your Modern Battlefield brief for Tuesday, December twenty-second.
+
+Here's the top line. Iran's Revolutionary Guard says it fired missiles at an American Patriot air defense site in Kuwait early this morning, after a drone strike in Iraq killed a militia commander and three Iranians. NATO allies have sent Romania anti-drone gear after last week's attacks on merchant ships, but it won't be working until January, and drones are now the most common unexploded hazard in the Black Sea. And wired drones that can't be jammed keep getting through, so Ukrainians are fighting them with nets and shotguns.
+
+Kuwait and Iraq.
+
+On Monday evening, a drone hit a car on the highway between Baghdad and Basra, killing four people. The militia Kataib Hezbollah named one of its commanders among the dead, and Iran's consul in Basra said three Iranians were killed. Iraq's prime minister called it a flagrant violation and ordered an investigation. The news site Axios reports the United States carried it out. Central Command and the Pentagon won't comment.
+
+Hours later, Iran's Revolutionary Guard said it fired surface-to-surface missiles at an American Patriot site at Ali Al Salem Air Base in Kuwait. Kuwait's army said its air defenses were answering missile and drone attacks, sirens sounded across the country, and the explosions people heard were interceptions. Kuwait reported no damage and no casualties. A week ago, the Guard claimed a hit on a drone control center at the same base, and an American official called that false.
+
+Why it matters. The air defense battery is now the named target, so the crews who protect the base also have to protect themselves, in the same country where a drone killed six American soldiers at Port Shuaiba this year. And every round of this starts with a claim nobody outside can check.
+
+Ports and ships.
+
+On Monday, a projectile hit a wharf at the Saudi port of Jazan. Saudi Arabia blamed the Houthis. A Filipino dock worker was killed and two others were hurt. A gas tanker with nineteen Indian crew was hit while tied up at a Houthi-run terminal in Yemen. Since Sunday, the British maritime agency has logged two tankers and a bulk carrier hit by unidentified projectiles in the Strait of Hormuz and off Oman, and this morning another tanker was hit off southern Iraq. None of the ships have been named, and only some crews are confirmed safe.
+
+Why it matters. The person killed was a dock worker at a port the Houthis named as a target the day before. Port workers and moored crews can't sail away from a threat, and with strikes unnamed and unreported, they decide whether to keep working with very little to go on.
+
+Colombia.
+
+On Monday, explosive drones hit an army patrol in rural Antioquia, wounding two soldiers and a lieutenant. They were reported stable, waiting for air support to pull them out. Radio reports blame a group of former FARC rebels. A soldier wounded by an explosive in a nearby town last week died on Sunday. Defense Ministry figures show soldiers and police wounded on duty rose from fifty-four in September to a hundred twenty-five in November.
+
+Why it matters. Patrols in remote mountains are now hit from the air by groups that had no air power a few years ago, and the wounded wait for a helicopter that has to fly into the same sky. The wounded count more than doubled in two months while the national anti-drone plan is still mostly announcements.
+
+Ukraine's night.
+
+Overnight into Tuesday, Russia launched a hundred fifty-four attack drones, and a hundred twelve of them were the fast jet-powered kind. Ukraine stopped eighty-nine of the jets, about seventy-nine percent, with hits at nineteen locations. Since early December, that rate has swung between about seventy-one and eighty-eight percent, so roughly one jet in five still gets through.
+
+In Zaporizhzhia, drones and glide bombs killed at least forty-three people in ten days, twenty-seven of them on two buses. Hospitals there are treating a hundred forty-two wounded, thirteen of them children, and rescuers were struck twice in one day last week. Officials have asked employers to let people work from home.
+
+Why it matters. In a city a couple dozen kilometers from the front, the people at risk are bus riders and repair crews, and the best protection officials can offer is to stay inside.
+
+Wired drones.
+
+Here's a small scene that says a lot. A Ukrainian battalion posted video of a remote-controlled ground robot on a snowy road under anti-drone netting. A Russian attack drone slipped under the net. The operator had already turned the robot around, and when the drone came in low, the robot fired a net and caught it. An adviser to President Zelensky says it was a fiber-optic drone, one that steers through a thin cable instead of a radio link, so jammers can't touch it.
+
+Ukraine's ground robots ran more than two hundred thousand supply and evacuation trips in the first eleven months of this year. They're slow, so they draw drones. And in Kharkiv, Ukraine's second-largest city, the mayor says seventy of a hundred fifty attacks in November came from these small attack drones, about one in ten of them wired. They've hit trams and buses about twenty-five kilometers from Russian lines. Car jammers and drone detectors can't see or stop the wired ones, so the city relies on netting over roads, cages on fire trucks, mobile shelters, and new police teams carrying pump shotguns.
+
+Why it matters. Electronic defenses are the ones that scale, and wired drones go around them. What's left is physical: a net, a cage, a shotgun, a quick operator. All of it has to be in the right place at the right second, and it works one drone at a time.
+
+The Black Sea.
+
+After drones hit three merchant ships near Romania's Sulina Canal last week, killing a tanker captain, NATO allies have sent Romania anti-drone jamming and interception gear. It's expected to be working by January. Romania confirms at least seven drones destroyed.
+
+There's a second problem in the same waters. A maritime security firm counted unexploded ordnance in the Black Sea since early twenty twenty-two. This year, drones made up nearly three out of every four cases, up from about one in seventeen in twenty twenty-two, while sea-mine cases fell sharply. Cases off Romania, Bulgaria and Turkey jumped from sixteen last year to sixty-nine this year. When jamming cuts a drone's link, or an interceptor or rifle brings it down whole, a live warhead can end up drifting. Romanian Navy divers go out to deal with them.
+
+Why it matters. Crews on a busy export channel get cover next month, not now. And every drone stopped without exploding becomes somebody else's problem later.
+
+Casualty care.
+
+The Army is testing a seventeen-gram sensor that clips to the ear, with a small patch on the neck, meant to show which casualties are quietly losing blood. Paired with an Army algorithm, it flagged bleeding about eighteen minutes before standard vital signs did, in a study by the Army Institute of Surgical Research. It came out of a triage prize challenge run with the Defense Innovation Unit. Three winners split close to a million dollars, and the device has been tried with the Fourth Infantry Division. The Army expects to buy about fifteen thousand devices of this kind within eighteen months, but only if the Food and Drug Administration clears the algorithm, and it hasn't yet.
+
+Why it matters. When drones keep helicopters away and there's one ride out, a medic has to choose who goes first, and the soldier bleeding inside can look fine until it's too late. The tool that might help waits on a civilian regulator, and it still has to work when the radios are jammed.
+
+Research.
+
+A pilot study in the Journal of Special Operations Medicine asked a question nobody had measured. Drones carrying radio scanners can find troops by what their equipment gives off. Special Forces medics carry handheld ultrasound to look for internal bleeding and collapsed lungs. So how loud are those devices? The team measured six handheld and portable ultrasound systems with a portable scanner on a military range. The probes gave off signals the authors call uniformly insignificant. But that only holds when the probe is paired with a screen that doesn't transmit. Many setups show the image on a phone or tablet with its radios on. The authors call it a pilot and say more testing is needed.
+
+Why it matters. Medics now have to think about every device's radio signature, not just its weight and battery life. The probe may be quiet, but the full kit around it hasn't been measured.
+
+One thing to think about.
+
+Today's thought is about drones that don't explode.
+
+Who's stuck with it. Navy divers and coast guards, police bomb technicians, farmers and fishermen, and the rescuers who reach a strike site first. Every drone that's jammed out of the sky, caught in a net, or knocked down by a rifle without detonating is still carrying its warhead. In the Black Sea, drones are now the most common unexploded hazard. On land, the same thing happens in fields, roofs and roadsides wherever drones are shot down.
+
+What's been tried. Dive teams and mine task groups at sea, disposal teams on land, and warnings to the public not to touch debris.
+
+Why it's still hard. The defenses that work best, jamming and nets and cheap interceptors, are often the ones that leave the drone in one piece. So success creates a growing pile of live explosives, scattered far from the front, in places with no trained disposal team nearby. Each one can be a different design, and nobody keeps a full count. The fight moves on, and the people who live and work there inherit what's left.
+
+That's your brief for Tuesday. Stay safe out there.
