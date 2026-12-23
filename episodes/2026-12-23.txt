@@ -1,0 +1,71 @@
+Good morning Brad, this is your Modern Battlefield brief for Wednesday, December twenty-third.
+
+Here's the top line. On the last night before Russia's own Christmas truce, Russia fired almost thirty ballistic missiles, plus cruise missiles and more than a hundred forty drones, at Kyiv and other cities, and nobody is set up to check whether the truce holds. A Russian attack drone used machine vision to lock onto a Ukrainian air defense team, a day after Iran named an American Patriot site in Kuwait as its target. And the Pentagon's new counter-drone handbook says plainly that the attacker still has the advantage.
+
+The night before the truce.
+
+Late Tuesday, Ukraine's Air Force warned that eleven Russian strategic bombers had taken off. Overnight and into this morning, ballistic missiles, cruise missiles and drones hit Kyiv and the region around it. As of seven this morning, emergency services counted two dead and eighteen injured in the capital. A five-story apartment building partly collapsed, a kindergarten was damaged, and a second wave after nine in the morning hit the North Bridge again. President Zelensky said Russia used almost thirty ballistic missiles and more than a hundred forty drones, and also struck Zaporizhzhia, where seventeen were hurt, including two children, and cities in three other regions. Kyiv lost power, heat and water in parts of the city, trams and trolleys stopped, and more than five hundred rescuers and police went out. These numbers are still early.
+
+Why it matters. Ballistic missiles are the threat that only scarce interceptors like Patriot can stop, and Russia saved a big salvo for the night before a pause. For city crews and soldiers alike, the most dangerous hours may be the ones right before a truce.
+
+A truce with no referee.
+
+Russia's first forty-eight-hour pause starts one minute after midnight, Moscow time, tonight, with two more starting December thirty-first and January sixth. Russia says it covers artillery, missiles, air strikes and drones. Ukraine's Joint Forces spokesman, Viktor Trehubov, said on television, quote, "we see absolutely no sign of that," end quote. He compared it to stopping a fast train for thirty seconds, and said nobody already in a firefight is going to look at the clock and stop. Zelensky says Ukraine will mirror whatever Russia does. During the Easter truce in April, Ukraine logged more than two thousand violations in the first fifteen hours, though no missile or long-range drone strikes. There is still no monitoring mechanism.
+
+Why it matters. Commanders now have to decide how many people stay on watch during a pause that may or may not hold. Ease off and you invite a surprise. Stay at full alert for two days and you wear out crews who haven't had a break in months.
+
+Moscow under a drone flood.
+
+Going the other way, Moscow's mayor says five hundred eighty-one drones flew toward the Moscow region in sixteen hours, from Tuesday evening to Wednesday morning, with ninety-four brought down near the city. Russia's Defense Ministry claims eight hundred fifty-two across many regions. Moscow's three main airports ran under restrictions, an airport in Yaroslavl closed for a time, and a major highway into Moscow was shut. These figures come only from Russian officials and state media, and the counts conflict. No damage was reported in Moscow.
+
+Why it matters. Even a defense that stops most drones still shuts airports and highways for a night. Every capital, including those in NATO, now has to plan for raids of hundreds of drones, where the cost is disruption as much as damage.
+
+The defenders become the target.
+
+A presidential adviser in Ukraine, Serhii Beskrestnov, who goes by Flash, posted video late last week of a Russian Geran attack drone striking one of Ukraine's mobile fire groups in Zaporizhzhia. Those are the small truck-mounted gun teams that hunt Shaheds. He judged from the footage that the drone used a mesh radio link and machine vision to lock onto the team, and said the auto-homing works accurately. A second Russian drone filmed the strike, and dozens of Russian channels posted it. No casualties were reported. His advice to every air defense unit was blunt: during an air raid alert, someone must always be watching the sky.
+
+Why it matters. Mobile fire groups are Ukraine's cheapest answer to the Shahed, and they survive by moving and hiding. A drone that can recognize them and dive on them, even when jammed, turns the hunters into the hunted. Like the Patriot crews in Kuwait, they can't defend anyone without exposing themselves.
+
+On Kuwait itself, there's still no American statement on Iran's claimed missile strike on the Patriot site, and no damage has been reported. Iran's Revolutionary Guard and Foreign Ministry vowed more retaliation for Monday's drone strike in Iraq.
+
+The Pentagon's own handbook.
+
+The Joint Interagency Task Force for counter-drone work released a ninety-six-page unclassified handbook for commanders, planners and operators. It says joint doctrine on small drones is modest, that enemies change their drones every two to four weeks, and that, quote, "the attacker still has the advantage." It tells units to use the cheapest weapon that works, not Patriots against Shahed-type drones. It says to train against swarms, fiber-optic drones and drones that fly themselves with no radio signal, and it warns that your own jamming can knock out your own radios, navigation and radar. It says counter-drone work is a job for every unit, not just air defenders. And it notes that National Guard troops on state duty can't use the military's counter-drone authority at home until they're put on federal orders. The handbook was cleared for release in late September, eighty-eight days before it came out.
+
+Why it matters. The official guide admits the defense is behind, and it puts the job on every soldier rather than a specialist branch. Guidance that takes three months to clear is chasing a threat that changes monthly.
+
+Ships at anchor.
+
+On Tuesday morning, the liquefied natural gas carrier GasLog Greece was hit by an unidentified projectile about seven nautical miles off Khor Fakkan, on the United Arab Emirates' coast, near the Fujairah anchorage. The crew put out the fire themselves, and no one was hurt. A cargo ship was hit a few miles away, and its crew is safe too. Nobody has said who fired.
+
+Why it matters. The strikes have moved to the anchorages outside the Strait of Hormuz, where ships sit still waiting their turn. That makes them easy to find and hard to defend, and the crews fight the fires alone because nobody else is close.
+
+Colombia.
+
+On Tuesday night, drones hit the police station in Arenal, in southern Bolívar, again. That's at least the fourth drone attack on that one station since late November. Officials haven't confirmed injuries. The governor promised the best technology and special forces in the coming days, without saying what or when.
+
+Why it matters. A small station hit four times in four weeks has become a practice target, and the officers inside are waiting on promises.
+
+Cargo drones, and wounded later.
+
+The Army has asked companies for white papers on autonomous cargo drones that don't need a runway, to support brigade combat teams. It wants mature, off-the-shelf aircraft carrying at least three hundred pounds, ideally more than eight hundred. Casualty evacuation is listed as a later upgrade, not a starting requirement. Vendors will fly at a demonstration in restricted American airspace, with the government arranging radio spectrum. Papers are due January eighteenth.
+
+Why it matters. Ukraine is already flying wounded soldiers out by drone, and here the wounded come later. And a test range with spectrum set aside is the opposite of the jammed, watched sky these aircraft would really fly in.
+
+Casualty care.
+
+Two commentaries came out Monday in the journal Military Medicine. In the first, leaders of the Joint Trauma System at the Defense Health Agency respond to two recent civilian trials that found no survival difference between small amounts of whole blood given before the hospital and separate blood components. They argue those civilian systems are too different from combat to carry the result over, and that whole blood remains critical to combat casualty care. The trouble is that the trials military medics need, with long evacuations and no resupply, are nearly impossible to run.
+
+In the second, surgeons from the First Marine Division argue that medical care gives off signatures, radio, heat, sound, light, network traffic and supply runs, and that over about four days of prolonged care these pile up into a pattern the enemy can recognize. They call it signature convergence, and they say nobody knows how far the wireless emissions of field medical devices can be detected. That builds on yesterday's study of nearly silent ultrasound probes. Both are commentaries, and I read the summaries, not the full text.
+
+Research.
+
+A peer-reviewed review in the journal Advances in Military Technology, from a researcher at a national defense university, rated four kinds of defense against first-person-view attack drones, meaning jamming, shooting them down, directed energy weapons and passive measures like nets and cover. Drawing on studies, statements and contracts since twenty eighteen, it concludes that fiber-optic control has made jamming useless against those drones, and that no single category covers every threat. The evidence points to layering all four. I could read only the summary, so there are no numeric ratings to report.
+
+Why it matters. Layering sounds simple, but it means a small unit has to carry, power, staff and coordinate four kinds of defense at once.
+
+The one thing to think about today.
+
+Holiday watch. Tonight a truce starts that nobody can verify, Russia just used the night before it for a heavy ballistic salvo, and a Ukrainian adviser's whole lesson from a drone that hunted an air defense team was that someone must always be watching the sky. For American troops in Kuwait and the Gulf, Christmas is also when units often run thin, with people on leave and fewer hands on every shift. Here's why it's hard. Vigilance is a staffing problem, not a mood. Every person on watch through a quiet holiday night is a person not resting, and crews under fire for months need rest. But the enemy knows the calendar too, and the gaps it looks for are exactly the ones a pause or a holiday creates. Nobody has a good formula for how many eyes to keep on the sky when the other side says it has stopped, and the cost of guessing wrong falls on the people who were told they could relax.
+
+That's your brief. Stay safe out there.
