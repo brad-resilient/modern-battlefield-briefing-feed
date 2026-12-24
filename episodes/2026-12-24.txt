@@ -1,0 +1,67 @@
+Good morning Brad, this is your Modern Battlefield brief for Thursday, December twenty-fourth.
+
+Here's the top line. Russia fired more than eighty missiles and about two hundred forty drones at Ukraine in the hours before its Christmas truce, killing at least twenty people and hitting a Red Cross office in Kyiv, and the truce is now in force with nobody checking it. A Finnish fighter jet shot down an object that crossed from Russia, Finland's first air-to-air kill since World War Two, and Finland still doesn't know what it was. And Congress has gone home without extending hazardous duty pay, which the law says cannot be paid after December thirty-first.
+
+The barrage before the truce.
+
+In his Wednesday evening address, President Zelensky said Russia launched more than eighty missiles in six waves, including at least thirty-six ballistic missiles and forty cruise missiles, plus two hundred forty drones. He called it one of the largest attacks of the year. Ukraine's Air Force hasn't published how many it shot down. Al Jazeera counted at least twenty dead across Ukraine in about a day, eleven of them in Zaporizhzhia. In Kyiv, a police official told Radio Free Europe that ten died and at least forty were wounded, though counts vary. Power, heat and water went out across the capital.
+
+The International Committee of the Red Cross said a drone hit one of its main Kyiv offices and injured one staff member.
+
+Then, at eleven at night Kyiv time, the first forty-eight-hour pause took effect. It runs to late on Christmas Day. Both sides say they will answer any violation, and the early reports describe none so far. There is still no monitoring mechanism.
+
+Why it matters. Russia spent a big share of its scarce ballistic missiles in the hours before a pause, when defenders might have expected things to ease. Even a humanitarian office known to both sides wasn't safe in a barrage that size, and if the shooting starts again, there's no referee.
+
+Finland shoots, then asks what it was.
+
+At eighteen minutes past eleven on Wednesday morning, a single object crossed Finland's eastern border. It flew a straight line that avoided towns, and Finnish Hornet fighters followed it, dropping below the clouds to find it. Twenty-five minutes after it crossed, the Air Force commander, Major General Timo Herranen, authorized fire, and the defense minister confirmed. About ten minutes later, a Hornet brought it down with a radar-guided air-to-air missile, deep inside central Finland.
+
+Herranen couldn't say whether it was a drone or a missile, and he declined to say whether it was heading for an ammunition facility in the nearby town of Haapajärvi. Back in March, one drone that crashed in Finland turned out to be a Ukrainian stray, pushed off course by Russian jamming, Ukraine said.
+
+Why it matters. The Finns had radar tracks and fighters alongside for half an hour and still couldn't say what the object was or who sent it. With Ukraine flying hundreds of drones at Russia and jamming knocking some off course, every object that crosses a border becomes a fast judgment call, and an air-to-air missile is an expensive answer.
+
+Interceptors for the sentry at the gate.
+
+On Monday, Poland signed a contract worth roughly nine point seven million dollars with a company in Kraków for a hand-launched counter-drone system. Polish outlets report two hundred sets with two thousand interceptors. Each interceptor is a folding, single-use quadcopter of about nine hundred grams, roughly two pounds, thrown by hand or launched from a tube. It finds its target with a camera and machine recognition, with no one steering it, and rams it at up to about a hundred sixty kilometers an hour. The ministry names sentries at military sites and key installations among the users. It's meant as the last layer, for when jammers and heavier air defenses have failed and a drone is a few hundred meters out. No range, flight time or hit rate has been published, and the maker's claim that jamming won't throw it off hasn't been independently tested.
+
+Why it matters. A guard at a gate gets seconds, not minutes, and Poland is betting that a camera-guided drone can do the aiming for them. The guards will find out how well it works when they need it.
+
+Fighter jets hurt by their own kills.
+
+Belgian television filmed a Ukrainian F-16 in a repair hangar with a large hole just below the canopy, which an aviation news site attributes to fragments of a Russian drone shot down at close range. Because Ukraine is short of air-to-air missiles, its pilots mostly use the cannon, which means flying close and often straight through the debris, and engines can swallow it. Ukraine's commander-in-chief credits the F-16s with forty percent of the jet-powered drones shot down. But a source told Dutch public television that fewer than ten of the forty-three jets donated by the Netherlands and Denmark can fly right now, and some overhauls have taken forty weeks instead of twelve.
+
+Why it matters. The pilots doing the most dangerous counter-drone job are taking risks that peacetime rules would never allow, because cheaper weapons are scarce. Every jet damaged by debris leaves the line for months, and fewer jets means more drones get through.
+
+Colombia keeps learning one attack at a time.
+
+The news site Infobae pulled together the numbers this week. A Colombian research group counted two drone attacks in all of twenty twenty-three, and four hundred thirty-nine this year through December fourteenth. The United Nations mine action service counted four hundred ninety-seven dead and wounded from January through November, nearly forty percent of them civilians. Armed groups can build a drone for under about seventeen hundred dollars from parts bought online and carry up to fifteen kilograms of explosives. Jammers do nothing against the fiber-optic drones now showing up. One analyst told Infobae there is no single line of communication with all the units in Colombia for sharing attack data.
+
+Why it matters. Police stations and army patrols are learning one attack at a time, with no shared channel to pass on what worked. The armed groups adapt to each new countermeasure fast, so a unit that can't learn from the next town over is always behind.
+
+Cuba's reported drones and Guantánamo.
+
+The New York Times reported this week that American planners are weighing military or covert strikes on Cuban military equipment, especially drones Cuba has reportedly bought from Russia and Iran. In May, Axios reported, citing an unnamed official, that Cuba had acquired more than three hundred military drones and discussed using them against the Guantánamo naval base. That has not been independently confirmed. Hundreds of Marines and special operations troops are heading to Guantánamo for a roughly monthlong exercise. About three thousand Americans are stationed there, and the base tested its counter-drone defenses in a live-fire exercise in November. Officials say action is not imminent.
+
+Why it matters. Guantánamo is a small base on an island, with a hostile neighbor at its fence line. If the drone reports are true, its defenders face the same short-warning problem Gulf bases have faced all year, with very little room to spread out.
+
+Scoring a blast-injured limb.
+
+This one is peer-reviewed, from the journal Military Medicine, published online November twenty-sixth by surgeons at Bogomolets National Medical University in Kyiv. I could read only a summary of the abstract. The authors built a blast trauma severity scale that scores five things, from the body's overall response to bone, soft tissue, nerves and vessels. They tested it on three hundred eighty-seven military patients treated at one hospital from January twenty twenty-three to April twenty twenty-six. Fifty-six of them, about fifteen percent, had a major amputation, rising from none in the mildest grade to about seventy percent in the worst. The score predicted amputation well, and each added point roughly doubled the odds. The authors say it still has to be tested at other hospitals.
+
+Why it matters. Existing scores were built for civilian trauma, not for drone and blast wounds that mix burns, broken bone and torn vessels in one limb. Without a shared way to describe how bad a wound is, surgeons can't compare care across hospitals or know which changes actually save limbs.
+
+Danger pay runs out.
+
+The House held its last votes on Monday without taking up the defense bill, and the Senate left on Sunday. Authority for more than thirty special pays and bonuses ends December thirty-first, including hostile fire and imminent danger pay and enlistment and reenlistment bonuses. The services can keep honoring agreements already signed, but the law says no hazardous duty pay may be paid after December thirty-first. The new Congress, with Democrats running both chambers, convenes January third.
+
+Why it matters. Troops in Kuwait and the Gulf face a gap in danger pay just as Iran's Revolutionary Guard names their sites as targets, and the fix needs a vote from a new Congress whose January calendar is already full.
+
+Quick follow-ups.
+
+Iran's Revolutionary Guard claimed three tankers hit mines and caught fire in the Strait of Hormuz on Wednesday. That claim is unconfirmed, and no casualties were reported. Central Command said it disabled a cargo ship trying to break the blockade in the Gulf of Oman, with its crew unharmed. There's nothing new on the Patriot site in Kuwait, the counter-drone gear for Romania, the microwave weapon promised for an American base by Christmas, or approval for the Army's hidden-bleeding sensor.
+
+The one thing to think about today.
+
+Who owns the shot. In Finland, it took twenty-five minutes, a general and a minister to authorize one missile against an object they still can't name. In Poland, the newest answer for a sentry is a drone that does its own aiming, with no one steering it at the end. Here's why it's hard. Cheap drones arrive faster than people can decide, so the pressure is to let software pick and track the target. But software that recognizes a drone has to be trusted not to recognize the wrong thing, a friendly drone, a bird, a stray from the next country over, and none of these systems has published how often it gets that wrong. When a self-aiming interceptor hits the wrong target, it isn't clear whether the blame falls on the guard who threw it, the officer who set the rules, or the people who wrote the code. Until someone settles that, every army handing the aim to a machine is also handing its sentries a responsibility nobody has defined.
+
+That's your brief. Merry Christmas, and stay safe out there.
