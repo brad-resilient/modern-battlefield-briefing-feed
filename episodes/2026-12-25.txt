@@ -1,0 +1,69 @@
+Good morning Brad, this is your Modern Battlefield brief for Friday, December twenty-fifth. Merry Christmas. The holiday truce in Ukraine stopped Russia's missiles and big drone raids, but more than four thousand small attack drones still flew at the front on its first day. Before the pause, Ukraine stopped only a few of thirty-six ballistic missiles because it is short of interceptors, and one target was the Kyiv hydroelectric dam. And SpaceX now says it slowed Ukraine's satellite links in October because drones were flying on them.
+
+It's a holiday, so news is thin, and several items today are follow-ups.
+
+The truce, day one.
+
+Zelensky said that since the pause began, there were no Russian missile strikes, no glide bombs, and no mass drone attacks. That is real. But the front did not go quiet. For Thursday, Ukraine's General Staff counted one hundred and one combat clashes, about six hundred and sixty shelling attacks, and four thousand and thirty-three kamikaze drones. That's well below recent averages. Two people were killed in Donetsk region. In Zaporizhzhia alone, the regional official counted four hundred and sixty-five drones, mostly first-person-view drones, and four wounded.
+
+Russia says it is strictly observing the truce, and accuses Ukraine of three hundred and forty-six violations. None of these numbers can be checked. Ukraine's negotiator, David Arakhamia, said the United States has set up a monitoring channel through US European Command, with Ukrainian and Russian military intelligence representatives. This pause ends late tonight. Two more are scheduled, December thirty-first to January second, and January sixth to eighth.
+
+Why it matters: a truce can hold at the top and still leave a soldier in a trench facing thousands of small drones a day. Each side counts the other's violations. Nobody independent sees the drone feeds. And a soldier has to decide, alone, whether shooting back breaks the pause.
+
+The barrage before the pause.
+
+Ukraine's Air Force has now published partial figures for the December twenty-second to twenty-third attack. It stopped thirty-three of thirty-six cruise missiles, about eighty-four percent of the jet-powered Shahed drones, and about seventy-eight percent of the older propeller Shaheds. On ballistic missiles it said only that several were intercepted. Zelensky was blunter: thirty-six missiles flew ballistic paths, and there were only a few intercepts because of a shortage of interceptors.
+
+Zelensky and the foreign minister also said Russia tried to damage the dam of the Kyiv Hydroelectric Power Plant, which Zelensky said hundreds of thousands of lives depend on. No damage to the dam has been reported.
+
+Why it matters: the jet drones that were new this autumn are now being stopped at rates as high as the older drones. But ballistic missiles mostly get through, because each one needs a scarce, expensive interceptor. A dam can't be moved, spread out, or hidden. Its only protection is the same short supply of interceptors guarding everything else.
+
+The link you don't own.
+
+SpaceX put out a long statement on December twenty-third. It says that in mid-October it learned its service could be used for drone warfare, and set a default speed limit of about eighty miles per hour on Starlink-based communications in Ukraine. SpaceX says the Air Force contract covered about three thousand five hundred lines and did not cover drones, and that it found extensive drone use on small Starlink terminals bought at retail stores. It says it later lifted the limit outside Russian-held areas, but kept it over occupied territory, and that the Air Force told lawmakers the change matched the contract.
+
+Ukraine's top diplomat in Washington says Kyiv got no warning of any misuse before the cuts, and understood slow aerial platforms were allowed. Zelensky said in October the disruption hurt Ukraine's ability to defend against Russian strikes.
+
+Why it matters: drone and interceptor crews built their tactics on a commercial link whose terms they never saw. They found out the rules had changed in the middle of operations. Any force flying on a network it doesn't own can lose it to a contract decision made far from the front.
+
+Finland's mystery object.
+
+Searchers found the wreckage at three forty-three in the morning on Christmas Eve, in a snowy forest near Pihtipudas. The Border Guard is analyzing it. Defense Minister Antti Häkkänen said nobody knows yet who was behind it, and no party can be ruled out. He added that similar incidents happened in other NATO countries this autumn. A Finnish newspaper reported, from one unnamed source, that it may have been Ukrainian.
+
+Why it matters: even with debris in hand, a country next to the war can't quickly say whose drone it was. Jamming can push drones hundreds of kilometers off course, so working out who sent one is slow. And that answer decides whether this was an accident or an attack.
+
+Counter-drone at home.
+
+The Air Force Reserve says its four hundred eighty-second Fighter Wing, at Homestead Air Reserve Base south of Miami, set up and networked new counter-drone systems and tested high-energy lasers ahead of the G20 summit that began December fourteenth. One system brought down a drone in a live-fire test on December third, and the wing ran a practice fight against a simulated attacker to work out tactics and who is authorized to engage. The program chief said they fielded it in a matter of months, buying through the Pentagon's counter-drone task force. But setup took coordination on fiber, power, and radio spectrum, plus what he called extensive policy alignment with the Pentagon and the Federal Aviation Administration. The release doesn't say whether anything was used during the summit, or whether the lasers have the aviation safety finding one other laser received in October.
+
+Why it matters: buying the gear was the fast part. Running it at a US base near a city meant settling power, spectrum, airspace, and who may fire, one base at a time.
+
+Cheap interceptors, and a question about cheap.
+
+Ukraine's defense ministry says it signed contracts for five times as many interceptor drones this year as last, the biggest jump of any category. It published no unit counts, spending, or hit rates. At War on the Rocks, Benjamin Jensen, a senior fellow at the Center for Strategic and International Studies and an Army Reserve officer, argues the United States leans too hard on single-purpose interceptors. He points to the Army buying about thirteen thousand Merops interceptors at around fifteen thousand dollars each, and says a hundred-thousand-dollar system that can switch missions can actually cost less overall than a ten-thousand-dollar one. His view: units that move, like Marine expeditionary units and airborne infantry, need flexible systems, while fixed bases can keep cheap ones.
+
+Why it matters: cost per kill is the number everyone tracks, but a small unit that can carry only one launcher needs it to handle whatever shows up. And with no published hit rates, nobody can compare the cheap option with the flexible one on real results.
+
+Gulf shipping.
+
+Iran's army claimed on Christmas Eve that eleven tankers and other ships hit mines and caught fire around the Strait of Hormuz in two days. The Revolutionary Guard navy claimed three more. Iran named no ships. The US Treasury secretary reportedly called the claims false, Central Command says the shipping lanes were cleared of mines, and an Agence France-Presse review found no evidence of mines in about two hundred ship attacks since the war began in February. Experts blame missiles and drones. Separately, drones hit two tankers south of Basra on Wednesday with no injuries, and a Qatari gas carrier was hit by an unidentified object on Tuesday, also with no injuries.
+
+Why it matters: a crew that doesn't know whether the threat is under the hull or in the air can't pick the right defense, whether to slow down and stay in a swept lane, or keep moving and watch the sky. Conflicting government claims leave the people aboard guessing.
+
+Casualty care.
+
+NATO and Ukraine are writing new procedures and training for medics working under drones, through their joint training and analysis center. It focuses on holding casualties longer near the point of injury, spreading medical support out, using unmanned vehicles to evacuate, and bringing telemedicine closer to the front. One piece is a trauma registry to record injuries, treatment, and outcomes.
+
+Why it matters: medics are holding casualties for hours or days because the road out is watched by drones. Without a registry, nobody can show which of those long-hold treatments actually save lives, so training is being written ahead of the evidence.
+
+Research.
+
+This is a government-commissioned review of published studies, not a peer-reviewed paper itself. Australia's Department of Veterans' Affairs released an update, dated November twenty-third, on repeated low-level blast, the kind gunners, breachers, and drone crews absorb over and over. The reviewers screened five hundred and sixty-two records and added twenty-six new studies. Some suggest leads, such as links between total blast exposure and brain aneurysms, and brain-scan differences in special operations troops. Others found nothing, or found effects that faded once age was accounted for. All twenty-six were rated very low certainty. The bottom line: the evidence still doesn't show that repeated low-level blast causes harm, and there is no safe exposure limit, no diagnostic test, and no proven treatment.
+
+Why it matters: troops take these blasts every day, but there's still no limit a commander could enforce and no test a doctor could order. You can't protect people against a dose nobody can define.
+
+One thing to think about.
+
+Today's hard problem: keeping soldiers safe during a truce that doesn't cover the weapons most likely to kill them. The Christmas pause did what it was built to do. The missiles and glide bombs stopped. But the danger at the front comes from small drones flown by thousands of separate crews, and those kept flying. Why is it hard? A missile launch is visible to radars and satellites, so a violation is easy to prove. A single first-person-view drone hitting a trench is not. The only record is usually the drone's own video, held by the side that flew it. Each side counts the other's violations, and the new US monitoring channel depends on both sides' intelligence services sharing evidence. Meanwhile, a squad leader under a drone has seconds to decide whether shooting it down will be called a violation. Truces with small drones need a way to see, count, and judge thousands of tiny attacks fairly, and right now nobody has one.
+
+That's your brief. Merry Christmas, Brad.
