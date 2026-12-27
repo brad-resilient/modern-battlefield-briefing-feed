@@ -1,0 +1,75 @@
+Good morning Brad, this is your Modern Battlefield brief for Sunday, December twenty-seventh. The Christmas truce in Ukraine ended late Friday night, and ballistic missiles hit Kyiv about an hour later, knocking out water to much of the city and heat to more than three thousand apartment buildings. Finland now says the object it shot down last week was most likely an armed Russian cruise missile, flying toward an ammunition depot. And the German state of Bavaria wants refineries and arms plants to be allowed to stop drones themselves, at their own cost.
+
+This covers the last three days, since there was no brief yesterday. The weekly roundup is also ready.
+
+How the truce ended.
+
+The forty-eight-hour pause expired at one minute past eleven on Christmas night, Kyiv time. The first explosions in Kyiv came at five past midnight, and a second round after two in the morning.
+
+Both sides then published their tallies. Ukraine's General Staff counted seven thousand three hundred and eighty-three Russian violations during the pause, more than six thousand of them drone strikes. Russia counted almost six thousand Ukrainian violations, most of them drone strikes too. The United States runs the monitoring channel through European Command, and the only thing it said was that neither side launched major long-range strikes during the pause. A Russian military source said its forces used the quiet to bring up ammunition and rotate troops, and a Ukrainian brigade spokesperson said the same about Russian buildup in Zaporizhzhia.
+
+A Ukrainian soldier there, who goes by Loki, told Reuters what the pause meant: not running to a cellar or dugout at every alert. In his words, two days when people can feel like human beings. More pauses are planned around New Year and Orthodox Christmas, though outlets give different dates.
+
+Why it matters: the only neutral observer could confirm that the big strikes stopped. The thousands of small-drone strikes at the front stayed in two sides' competing counts. Soldiers got rest, the other side got time to resupply, and nobody neutral can say whether that left them safer.
+
+Kyiv's water and heat.
+
+Zelensky said Russia fired eleven ballistic missiles, some made in North Korea, along with dozens of jet drones. Targets included power plants, the transmission grid, and a pumping station that supplies Kyiv's water. The Air Force reported no missile interceptions. It stopped fifty-six of seventy-three drones, including forty-five of fifty-seven jets, about seventy-nine percent. In Kyiv, one person was killed and at least thirteen were injured, and the left bank and part of the right bank lost water.
+
+Power came back to two hundred and sixty-five thousand homes by morning. But more than three thousand apartment buildings were left without heat, and the city had said heat repairs take five to seven days. Ukraine is arranging generators and diesel from the European Union. Last night Russia sent two hundred and twenty-nine drones, a hundred and forty-four of them jets. About seventy-eight percent of the jets were stopped, and drones hit twenty-four locations. There's still no report of damage to the Kyiv hydroelectric dam that was targeted before the truce.
+
+Why it matters: a pumping station or a heat plant can't be moved, hidden, or rebuilt in days. With too few interceptors for ballistic missiles, the people who keep the water and heat on are left repairing by hand, racing the next attack, while the city waits in the cold.
+
+The satellite link.
+
+After SpaceX explained last week why it slowed Ukraine's Starlink service, Congressman Jimmy Panetta said Congress should compel testimony. Elon Musk called him a traitor and said the Pentagon controls the military version of the service. A bill to create a commission with subpoena power isn't expected to pass before the new Congress sits on January third.
+
+Meanwhile, a former Ukrainian defense adviser reported that the military terminals stopped working when they were tilted while moving. A presidential adviser said it's unclear whether that was a fault, a false alarm, or a new restriction.
+
+Why it matters: when the people at the front learn the rules by watching their terminals go dark, they can't plan around them. They can't even tell a breakdown from a policy change on a network they don't own.
+
+Finland's missile.
+
+Finland's president, Alexander Stubb, now says the object shot down on December twenty-third was highly likely an armed Russian cruise missile. He said there's no reason to believe it was aimed at Finland. The air force chief said the warning came from Russian air traffic control in Saint Petersburg, that the missile flew a straight line from the Lake Ladoga area, and that it had to be shot down because it was heading for an ammunition depot at Haapajärvi. One open-source analyst estimates it was about three and a half minutes from the depot area when it was hit. On Christmas Day, a Russian transport plane was suspected of entering Finnish airspace, and on Saturday a Russian drone crashed in Poland, apparently thrown off course by Ukrainian jamming.
+
+Why it matters: Finland tracked this object for twenty-five minutes and still decided to shoot mainly because of what lay in its path, not because it knew what it was. Depots can't move, and a country not at war has minutes to decide whether a stray from someone else's war is a threat.
+
+Moldova's warhead in a field.
+
+In Moldova, police found a crashed drone on farmland near the Ukrainian border, with its explosive charge, about ninety kilograms, lying two hundred meters away. Police and soldiers destroyed it on Christmas Eve, and no one was hurt. Nobody has said where it came from. Moldova has recorded ninety air incidents this year, compared with thirty-seven in the previous four years combined, and it can track drones but has not been shooting them down.
+
+Why it matters: a neighbor that can see drones but not stop them sometimes learns about one only when a farmer finds the wreck. Every stray that lands intact leaves a live charge for police to find and clear.
+
+Counter-drone at home.
+
+On Tuesday, Bavaria's cabinet sent out a draft law that would let critical infrastructure, refineries, data centers, and arms and chemical plants detect and stop drones themselves, with tools like net launchers and jammers. They'd need trained staff, a background check, and liability insurance, and they'd pay for it all. A state official said police often arrive too late. Utility groups answer that they are not security authorities, and that the question of who pays for damage is unsolved.
+
+In Leipzig, police traced pilots for only twenty-eight of fifty-six suspect drone flights, and most of those were commercial jobs like roof work. And in Canada, from Christmas Eve, an oil refinery's own security office decides who may fly a drone over it.
+
+Why it matters: the guards at the gate see the drone first, but the power to stop it has belonged to police who come later. Handing that power to private operators moves the cost and the blame onto them, and most sightings will still be a roofer, not a saboteur.
+
+Light forces and bases abroad.
+
+The Army released its request for an air defense system that light infantry can drop from a plane or carry on a light truck. It says these troops currently lack a dedicated, mobile air defense, which it calls a significant survivability gap. Proposals are due in February, and the first battalion gets equipment in late twenty twenty-nine. The budget request is a hundred and eight million dollars for next year.
+
+In Kuwait, the Iraqi militia Kataib Hezbollah claimed a drone attack on an unnamed American base on Christmas Eve. Kuwait's army said it was intercepting hostile drones that evening, and its foreign ministry blamed armed groups in Iraq. There's still no American statement on that, or on Iran's claim of a missile strike on a Patriot site last week.
+
+Why it matters: airborne and air assault troops who go in first will be the least protected from drones for years. And crews in Kuwait now face fire from Iran and from militias next door, with short warning and claims that are hard to check.
+
+Shipping.
+
+Two more tankers were hit on Christmas Day, one set on fire northeast of Jubail in Saudi Arabia, the other on its way into the Strait of Hormuz. All crew were reported safe. In a single day last week, only fourteen ships crossed Hormuz, and eleven of them had their tracking transponders switched off.
+
+Why it matters: crews go dark to avoid being found, which also makes them harder to rescue, and late reports mean nobody has a full count of the attacks.
+
+Research: blood before hospital.
+
+A peer-reviewed review published last month in the journal Healthcare looked at Poland, a front-line NATO state. The authors read Polish law as allowing blood transfusion only in hospitals, with no lawful way to give blood at the scene or even to study it. The one exception is trained military paramedics in a crisis. Poland has no national trauma registry. They cite data showing each minute of delay to early resuscitation raises the odds of death by about two percent, and that eighty-seven percent of American combat deaths in the decade after two thousand and one happened before reaching a treatment facility. Ukraine does give blood before hospital, but its training isn't standardized and its outcomes aren't recorded. The legal reading is the authors' own.
+
+Why it matters: a drone or missile strike in Poland would produce wartime wounds under peacetime rules. Without a registry, nobody can show who would be saved, so the law and the evidence wait on each other.
+
+The one thing to think about.
+
+Protecting dams, water plants and other fixed utilities. A pumping station supplies the same neighborhoods from the same spot every day. It can't disperse, can't go dark, and can't be replaced from a warehouse. The people defending it are often civil engineers and plant guards, not soldiers, and the interceptors that stop ballistic missiles are guarding everything else too. In Kyiv, repairs take days while attacks come nightly. In Bavaria, the state is now asking site owners to buy their own defenses and carry the liability. The hard part is that everyone depends on these sites, but nobody's job is to protect all of them, and the attacker knows exactly where each one is.
+
+That's your brief. Have a good Sunday.
