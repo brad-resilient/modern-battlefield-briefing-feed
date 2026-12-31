@@ -1,0 +1,73 @@
+Good morning Brad, this is your Modern Battlefield brief for Thursday, December thirty-first.
+
+Here's the top line. In the last big strike before the New Year pause, Ukraine's Air Force says it stopped only two of fifteen ballistic missiles, even as it brought down about nine in ten drones. Every miner trapped by the Kryvyi Rih blackout made it back to the surface, some of them climbing emergency stairs. And an Indian seafarer was killed when a drone hit a merchant ship near the Strait of Hormuz.
+
+The final count.
+
+The Air Force has now counted the strike that came just before the pause. Between six in the evening on the twenty-ninth and late morning on the thirtieth, Russia launched fifteen ballistic missiles, forty cruise missiles and three hundred fifty attack drones. Two hundred eighty of those drones were jet-powered, about four out of every five.
+
+Ukraine reports three hundred ten drones and thirty-eight cruise missiles shot down or jammed. On ballistic missiles, the number is two out of fifteen. The Air Force didn't say what happened to the other thirteen. That's about fifty-five missiles, against the roughly seventy that intelligence had warned about. These are preliminary official figures.
+
+Across the country, eight people were killed and at least fifty-six injured, including three children. Five of the dead were in Zaporizhzhia region. Odesa and Kharkiv lost power, and President Zelensky said some parts of the grid will have to be rebuilt almost from scratch. And in Kherson that evening, hours before the pause, a drone hit an apartment and left a twelve-day-old baby girl in critical condition with a blast injury and an open head wound.
+
+Here's the problem in one comparison. Drone defense held at close to nine in ten. Ballistic defense held at about one in eight. Grid crews and families had days of warning, and it didn't change the math, because the interceptors that stop ballistic missiles are scarce and built abroad.
+
+The pause begins.
+
+The New Year pause took effect at one minute past eleven last night, Kyiv time, and runs to the same time on New Year's night. Nobody has described any monitoring. I didn't find reports of a mass strike overnight. But this morning a reporter in Kherson heard drones overhead twice, and local warning channels reported hostile drones over the city, with no strikes or injuries reported so far. Just before the pause, Russia's Kursk governor claimed a Ukrainian attack on the town of Lgov killed eighteen people, a claim that can't be verified.
+
+The hard part for people in a town like Kherson is that they can hear the drones and still not know whether the truce covers them.
+
+Out of the mine.
+
+Now the follow-up on Kryvyi Rih. The strikes knocked out the city's power just before three in the morning on the thirtieth. Rescue teams went into the mine after sunrise. At about eight twenty, one hundred forty-six miners were still underground, and the last of them reached daylight shortly after midday. The State Emergency Service says all three hundred thirty-two miners in the area were brought up safely, with no injuries reported. The city's defense chief had said two hundred twenty-three were caught in one mine; the reporting doesn't square the two numbers.
+
+How they got out tells the story. Miners worked by emergency lighting, and some climbed emergency stairs. Rescuers ran the hoist brakes and emergency lifts on generators. Up top, hospitals, water pumps and heating plants switched to backup power, and crews were still moving more than three hundred pumping and sewage stations onto it.
+
+One more note on backup power. In Kyiv yesterday afternoon, with no air raid alert on, an explosion partly collapsed an office building and injured four men. Police say, as a first finding, that batteries stored in the basement caught fire. In a city living through blackouts, the batteries that keep the lights on are now a hazard of their own.
+
+Guantánamo.
+
+At Guantánamo Bay, NBC reports that the Pentagon has told Southern Command to update its plans for possible Cuban retaliation against the base and other American assets, and to prepare for longer-term scenarios, including a collapse of the Cuban government.
+
+Meanwhile, Reuters reports that the warning about Iranian drones in Cuba came from Israeli intelligence in the summer of last year, and that American intelligence agencies haven't confirmed it. They only say Cuba tried to get Iranian drone technology. So the commanders are preparing families on a small base for retaliation driven by a threat their own intelligence can't confirm, and there's still no public guidance for those families.
+
+Robots on the road.
+
+Ukraine's ground robots ran more than two hundred three thousand missions in the first eleven months of this year, almost thirty-two thousand in November alone. They haul supplies, carry out the wounded and fight. And Russian drones now hunt them. The operations director of Brave One, Ukraine's defense technology cluster, said no vehicle should go to the front without protection, and that the field of protection systems is only taking shape. Soldiers asked for testing in real cluttered terrain and for systems that can tell a drone from a road obstacle.
+
+On the thirtieth, the Defense Ministry said one protection system had its first confirmed kills with the Ninety-Second Assault Brigade, with no numbers given.
+
+Here's why it's hard. Robots took over a lot of the most dangerous driving, including casualty evacuation, and that made them the target. What works on a test range has to work in trees and ruins without firing at the wrong thing, and nobody has published how often it works yet.
+
+Hormuz.
+
+In the Gulf, a drone hit the merchant ship Ocean Freedom near the Strait of Hormuz on the twenty-eighth. One of its seventeen Indian crew members died of their injuries, and India announced it the next day. India says more than ten Indians have been killed in the regional fighting. Iran's navy claims three tankers hit mines overnight on the twenty-ninth, and the Revolutionary Guard claims two more exploded. None of those ships were named and none of it is confirmed. One tracking service notes that ship counts there look low partly because fewer ships are visible to tracking systems. There's still no word on the two Indian sailors missing from the tanker Al Tarif since the twenty-sixth.
+
+The people most exposed here are civilian crews with no say in the route, sailing through claims nobody can confirm.
+
+Detection and the network you don't own.
+
+Two shorter items. Finland is buying about eighty million euros of drone-detection radars from the Dutch company Robin Radar, after four stray drones came down in Finland this spring and a Russian cruise missile crossed in last week. No number of radars, and no delivery date. The company says crews want to spot attack drones a bit earlier, at seven or eight kilometers. On a long border, those extra kilometers are the difference between a decision and a crash in a field.
+
+And on satellite links. On Tuesday, Ukraine's drone forces commander said Starlink isn't the only option. The main alternative, the European operator Eutelsat, has now sold Ukraine all the OneWeb capacity it has available. Its chief executive put it bluntly: we are not Starshield, we don't have military-level encryption. Its terminals cost about five times as much, and its whole capacity is small next to Starlink's. Separately, the Wall Street Journal reports that Kremlin officials warned that SpaceX satellites could become legitimate targets. SpaceX and the Kremlin deny that's why the speed caps came in. Either way, units are relying on a network they don't run, and the backup says plainly it can't take over.
+
+Jet drone contest.
+
+The Pentagon's Defense Innovation Unit has opened a contest for interceptors against jet-powered attack drones, with a live-fire test in April. The problem it points to is that American forces still lack a proven answer to the fast jet drones Ukraine faces every night. And the crews with the most experience stopping them, in Ukraine, need export approval from their own government and a customs broker just to bring their hardware to an American test.
+
+Research: self-aid under fire.
+
+For research, a peer-reviewed study in Military Medicine, published in November and read from the abstract. Two Ukrainian tactical medicine researchers followed almost two thousand mobilized soldiers who'd completed combat casualty care training, from August twenty twenty-two to May of this year. Of three hundred twenty-seven who were wounded, only seventy-one, about twenty-two percent, gave themselves first aid. Everyone else relied on a buddy. The barriers were severe pain, forgetting the steps, panic and poor visibility, and long evacuations were common. The authors suggest refresher training after a soldier's first combat. When drones hold up evacuation, those first minutes fall on the casualty and the person beside them, and pain, panic and darkness aren't things more classroom hours easily fix.
+
+Pay.
+
+Finally, the special pays lapse today. More than thirty of them, including hostile fire and imminent danger pay, submarine and diving pay, and aviation and sea pay. The Pentagon still hasn't said which payments stop or how many troops are affected. The defense bill has to start over when the new Congress meets on January third. The people under fire in the Gulf, near Iraq and at Guantánamo begin January without knowing whether back pay is coming.
+
+On this last day of the year, one line looking back. A year ago, jet drones were just starting to appear; this week they were four of every five drones Russia sent, and stopping ballistic missiles is still the hardest part.
+
+The one thing to think about.
+
+Here's the one thing worth thinking about today: people who work underground when the power fails. Kryvyi Rih got everyone out this time, but look at what it took. Generators already in place to run the hoist brakes. Emergency stairs that miners could climb. Rescue teams who could reach the mine after a night of missile strikes. Mines were designed on the assumption that the grid is always there, and in this war the grid is the target. Backup power has to be installed, fueled and protected before the strike, at every shaft, and it has to work at three in the morning. And every hour below ground in the dark is an hour when nobody up top can be sure who's still down there. That's a problem for mine owners, rescue services and city utilities all at once, and it doesn't go away when the pause ends on New Year's night.
+
+That's your brief. Happy New Year, Brad.
