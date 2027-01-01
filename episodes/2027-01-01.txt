@@ -1,0 +1,65 @@
+Good morning Brad, this is your Modern Battlefield brief for Friday, January first, New Year's Day.
+
+Here's the top line. The New Year pause stopped Russia's missiles, glide bombs and big drone raids, but not the small drones: Ukraine counted more than three thousand drone strikes on the first day, and a drone hit on a car in Kharkiv killed a sixteen-year-old. Around the Strait of Hormuz, civilian crews are switching off their tracking signals and moving farther out to stay alive, after the deadliest month for seafarers since March. And the American agency that runs the nuclear weapons complex is testing lasers and microwaves to stop drones at its sites.
+
+A quick note: it's a holiday, the news slowed sharply after midday on New Year's Eve, and on several threads we've been following, the honest answer is no news yet.
+
+The pause.
+
+The second of three holiday pauses began at eleven oh one on the night of December thirtieth, Kyiv time, and runs until the same time tonight. On paper it covers all weapons, across all of Ukraine and the Black Sea. By eight on New Year's Eve, Ukraine's General Staff had counted three thousand nine hundred forty Russian violations: three thousand one hundred forty-two drone strikes, seven hundred fifty shelling attacks, and forty-eight ground assaults. Three civilians were killed and eleven injured. No missiles, aerial bombs or large drone raids were launched that day. Those are Ukrainian counts that nobody independent has checked.
+
+In Kharkiv, a Russian Molniya drone hit a civilian car in the eastern part of the city around one in the afternoon. A sixteen-year-old boy was killed, and a twenty-four-year-old man and a seventeen-year-old were hurt. The mayor says a second drone came at the same spot about fifty minutes later. A brigade press officer put it bluntly: "The only attacks that have stopped are those involving glide bombs." Small attack drones, he said, were still working his sector.
+
+Why it matters: what stopped is the long-range, countable stuff. What kept going are the short-range drones that hunt cars and people near the front, the hardest weapons to count or pin on anyone. And a family in Kharkiv hearing an alert has no way to know whether the pause applies to them.
+
+On your other follow-ups: no further explanation from Ukraine's Air Force on the thirteen ballistic missiles it didn't account for in the strike before the pause. In Kherson, the governor reported one killed and sixteen injured over the day the pause began, without saying which attacks came after it started. Nothing new from Kryvyi Rih beyond the miners being out safely.
+
+Hormuz and the Red Sea.
+
+Reporting from Bloomberg, republished by the shipping site gCaptain, says that after Iran stepped up attacks on offshore hubs in the United Arab Emirates and Oman last month, ship-to-ship oil transfers have moved south toward Sohar and off Muscat, and some all the way to India's Gulf of Kutch. Gulf producers have been moving ships through the strait with their transponders switched off so they can't be tracked. At least seven people died crewing ships through Hormuz in December, the worst stretch since early March, according to International Maritime Organization data.
+
+On December thirtieth, a vehicle carrier was seen burning about five nautical miles off Fujairah after a reported projectile strike. The crew's condition wasn't known. And on New Year's Eve, the Saudi-led coalition in Yemen said the Houthis had started laying drifting mines in southern Red Sea shipping lanes, and that it had removed twenty-six. That's unverified. Still no word on the two Indian sailors missing from the Al Tarif.
+
+Why it matters: going dark and moving farther out are the things crews can actually do for themselves. But a ship nobody can see is also a ship that's harder to find if it's hit. The people carrying that risk are civilian mariners who don't choose the route.
+
+Protected movement.
+
+On the other side of the front, Russia is hardening its land road to occupied Crimea. With the Kerch Bridge road damaged since November, more trucks use the route through occupied Mariupol. An occupation monitoring group describes anti-drone firing posts at nearly every major junction, with flags showing the danger level, nets strung over the road, mobile fire teams, and convoys running without escorts, dressed up with advertising and civilian plates. Ukraine's drone forces commander says traffic fell eighty-nine percent within a week of Ukraine's strikes in July and has only partly recovered.
+
+Why it matters: this is what protecting a long supply road from drones really looks like, and it costs manpower while leaving most of the road exposed. Ukrainian drivers face the mirror image of the same problem.
+
+Far from Ukraine, Pakistan's military says militants using armed quadcopters attacked a border post in Balochistan, near the Afghan frontier, killing eighteen soldiers. Those are the military's figures. Cheap armed drones have now spread to insurgent raids on remote outposts, where the garrison is small and help is far away.
+
+Counter-drone at home.
+
+The National Nuclear Security Administration, which runs America's nuclear weapons complex, is testing lasers and high-power microwaves against drones at its sites, according to a Wall Street Journal report summarized by the trade site DroneXL. It reportedly also wants lasers on trucks carrying nuclear material on public highways. The Pentagon's anomaly office counted fifty drone reports near American nuclear infrastructure in fiscal twenty twenty-five, up from eighteen the year before. An analyst at the Union of Concerned Scientists said the agency is "playing catch-up."
+
+Why it matters: these sites sit in American airspace, where every shot has to be safe for aircraft and people nearby. Protecting a truck moving down a public highway is harder still, and nobody has published the rules for when to fire, how pilots get warned, or what happens after a miss.
+
+Detection and warning.
+
+The Army has awarded an eleven and a half million dollar production contract for vehicle-mounted sensors meant to spot small drones in rain, fog, smoke and glare, the exact conditions where cameras and radar struggle. No detection range, delivery schedule or test data has been published, so crews can't yet judge how much of that gap it closes.
+
+And Estonia's defense minister says Russia has started restoring abandoned World War Two airfields less than two hundred kilometers from the Estonian border, sites he says could become long-range drone launch points in under a month. That's his claim, not independently confirmed. Estonia plans two hundred concrete border bunkers by twenty thirty-five: a threat that appears in weeks, against protection that takes years.
+
+Hardening and the grid.
+
+In Kyiv, seven of the city's ten districts lost power on the evening of December thirtieth. People have been getting only a few hours of electricity a day, heat has been mostly out since the December twenty-third attack, and running water only came back around midday on New Year's Eve. The prime minister ordered extra repair crews out to use the pause, saying Ukraine must make effective use of the ceasefire. Crews get forty-eight hours of relative safety to fix what took one night to break, and the grid has to be ready again the moment the pause ends.
+
+On Guantánamo: CBS and CNN report a CIA assessment that Cuban-made drones can't reach the American mainland. It's unpublished, and says nothing about the naval station, which sits on Cuban soil. Still no public guidance for families at the base.
+
+On the rest of your list: the special pays lapsed on New Year's Eve, and there's still no Pentagon list of which pays stop or any word on back pay. The new Congress convenes on Sunday, January third, and the incoming Senate Armed Services chair has asked the defense secretary to testify on January twelfth. Nothing new on Starlink or Eutelsat, ground-robot protection, Poland's lab tests on the drone that exploded in its field, or the Army's hidden-bleeding sensor.
+
+Casualty care.
+
+The Kyiv Post profiled two Ukrainian soldiers wounded by small drones. One went through two comas and forty operations, and five more failed to save his left hand. The other lost a leg, a hand and several fingers, and had twenty-one operations in nine hospitals over about twenty-one months. Delivery of a new hand prosthesis from a Ukrainian maker has slipped from four weeks to about six, because a three-D printing partner was hit in a Russian attack. Certified prosthetics specialists are scarce: the first graduates of new training programs arrive next year. One veteran says his pension and compensation come to about fifty dollars a month, half of it spent on medicine. A drone wound often means years of care, and the people and supplies for that long tail are short.
+
+Research.
+
+A peer-reviewed study in the journal Military Medicine, published in November and read from the abstract, comes from a team at Brooke Army Medical Center and the Joint Trauma System. They simulated a division of about eighteen thousand people over a thirty-six-day campaign, with three small forward surgical sites and one larger hospital. At the highest casualty rate tested, sending every casualty to the nearest surgical site meant an average wait for surgery of about one hundred thirty-six hours. Bypassing to the bigger hospital cut that to about nineteen hours. At moderate casualty rates, more than half the delay was simply waiting in line for an operating table. The authors stress it's a model that assumes easy evacuation and no enemy action. The point is that even if nobody were hunting the ambulances, a big war would jam the operating rooms, and fixing that means knowing in real time where the line is shortest.
+
+The one thing to think about.
+
+Here's the one thing worth thinking about today: getting the record of the dead and wounded right. Look at what surfaced just in the last two days. In Kharkiv, early reports said the man hurt in the car was the dead boy's father; prosecutors later said that was wrong. A soldier from Zhytomyr who came home in Wednesday's prisoner exchange had first been reported killed, then listed as missing, and only later confirmed as a prisoner, after his family saw him in a video. Errors like these land on a family, on the pay and benefits they're owed, and on the counts that leaders use to judge whether a truce is holding. It's hard because the first word comes from whoever saw it, in the dark, under drones, with no way to go back and check, and correcting it later depends on a body being found, a prisoner appearing on a screen, or someone taking the time to set the record straight.
+
+That's your brief. Happy New Year, Brad.
